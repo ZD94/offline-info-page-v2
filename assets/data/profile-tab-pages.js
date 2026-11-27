@@ -295,6 +295,11 @@
   ]
 
   const questionnaireScreenshots = [
+    '前置01-会员注册弹窗.png',
+    '前置02-登录.png',
+    '前置03-会员成功.png',
+    '前置04-重置密码.png',
+    '前置05-重置密码邮件已发送.png',
     '0.png',
     '1.jpg',
     '2.png',
