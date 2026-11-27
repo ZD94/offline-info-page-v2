@@ -1743,7 +1743,7 @@
       <div class="baseline-heading">
         <button id="checkManualAnnotations" class="action-button check manual-annotation-check-action" type="button" aria-controls="manualAnnotationCheckResult" aria-expanded="false">检查当前标注结果</button>
         <h2 class="baseline-title">人工标注</h2>
-        <button id="summarizeCurrentTabImagePoints" class="readonly-badge editable-badge manual-annotation-summary-action" type="button" aria-controls="currentTabImagePointSummaryDialog" aria-expanded="false">四个 Tab 图片打点汇总</button>
+        <button id="summarizeCurrentTabImagePoints" class="readonly-badge editable-badge manual-annotation-summary-action" type="button" aria-controls="currentTabImagePointSummaryDialog" aria-expanded="false">全部 Tab 图片打点汇总</button>
       </div>
       <div id="manualAnnotationEditor">
         <div class="content-heading">
@@ -1774,7 +1774,7 @@
     <section id="currentTabImagePointSummaryDialog" class="current-tab-point-summary-dialog" role="region" aria-labelledby="currentTabImagePointSummaryTitle" hidden>
       <div class="current-tab-point-summary-card">
         <div class="current-tab-point-summary-heading">
-          <h2 id="currentTabImagePointSummaryTitle" class="current-tab-point-summary-title">四个 Tab 图片打点汇总</h2>
+          <h2 id="currentTabImagePointSummaryTitle" class="current-tab-point-summary-title">全部 Tab 图片打点汇总</h2>
           <button id="closeCurrentTabImagePointSummary" class="current-tab-point-summary-close" type="button">关闭</button>
         </div>
         <p id="currentTabImagePointSummarySummary" class="current-tab-point-summary-summary"></p>
@@ -1867,7 +1867,7 @@
   <script src="assets/data/post-questionnaire-text.js?v=20261109-01"></script>
   <script src="assets/data/zh-questionnaire-variants.js?v=20261109-01"></script>
   <script src="assets/data/review-questionnaire-text.js?v=20261109-01"></script>
-  <script src="assets/data/profile-tab-pages.js?v=20261117-01"></script>
+  <script src="assets/data/profile-tab-pages.js?v=20261127-03"></script>
   <script src="assets/data/ai-questionnaire-translations.js?v=20261109-02"></script>
   <script src="assets/data/deepseek-questionnaire-translations.js?v=20261109-04"></script>
   <script>
@@ -4224,7 +4224,7 @@
         if (report.entries.length === 0) {
           const empty = document.createElement('p')
           empty.className = 'current-tab-point-summary-empty'
-          empty.textContent = '四个 Tab 暂无图片打点。'
+          empty.textContent = '全部 Tab 暂无图片打点。'
           elements.currentTabImagePointSummaryContent.append(empty)
           return
         }
@@ -4290,7 +4290,7 @@
         if (!elements.currentTabImagePointSummaryDialog.hidden) return closeCurrentTabImagePointSummary()
         if (!flushManualAnnotationAutoSave()) return false
         elements.summarizeCurrentTabImagePoints.disabled = true
-        setAnnotationStatus('正在加载四个 Tab 的图片打点…')
+        setAnnotationStatus('正在加载全部 Tab 的图片打点…')
         try {
           await loadAllTabsManualAnnotationsForSummary()
           const report = createAllTabsImagePointSummary()
