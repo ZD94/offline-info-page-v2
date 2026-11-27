@@ -1890,6 +1890,7 @@
       const MANUAL_ANNOTATION_AUTO_SAVE_DELAY_MS = 600
       const MANUAL_ANNOTATION_CHECK_GAP_PX = 16
       const SCREENSHOT_LANGUAGE = 'zh'
+      const QUESTIONNAIRE_SCREENSHOT_TAB_ID = 'questionnaire-tab'
       const DEFAULT_SCREENSHOT_DIRECTORY = '我的tab'
       const ASSET_VERSION = 'offline-info-page-v2-20261113-13'
       const screenshotTabs = normalizeScreenshotTabs(window.SCREENSHOT_TABS)
@@ -2056,6 +2057,10 @@
       let annotationMode = 'numbered-point'
       let annotationExportAllBusy = false
       if (!Object.hasOwn(languageLabels, currentLanguage)) currentLanguage = 'en'
+      if (currentScreenshotTab.id === QUESTIONNAIRE_SCREENSHOT_TAB_ID) {
+        currentLanguage = 'zh'
+        writeStorage(LANGUAGE_STORAGE_KEY, currentLanguage)
+      }
       if (!Object.hasOwn(languageLabels, currentTranslationLanguage) || currentTranslationLanguage === 'zh') currentTranslationLanguage = 'en'
       if (!['baseline', 'translation'].includes(currentReviewMode)) currentReviewMode = 'baseline'
       if (!Number.isInteger(currentPage) || currentPage < 0 || currentPage >= pageNames.length) currentPage = 0
@@ -2074,6 +2079,18 @@
         } catch {
           // The page remains usable when storage is unavailable.
         }
+      }
+
+      function isQuestionnaireChineseAnnotationMode () {
+        return currentScreenshotTab?.id === QUESTIONNAIRE_SCREENSHOT_TAB_ID && currentLanguage === 'zh'
+      }
+
+      function isManualAnnotationReadOnly () {
+        return currentLanguage === 'zh' && !isQuestionnaireChineseAnnotationMode()
+      }
+
+      function isManualAnnotationTranslationReadOnly () {
+        return currentLanguage !== 'en' && !isQuestionnaireChineseAnnotationMode()
       }
 
       function cloneScreenshotPages (pages) {
@@ -2419,7 +2436,7 @@
       }
 
       function updateAnnotationControls () {
-        const isReadOnly = currentLanguage === 'zh'
+        const isReadOnly = isManualAnnotationReadOnly()
         elements.annotationNumber.disabled = isReadOnly
         elements.annotationImageNumber.disabled = isReadOnly
         elements.annotationNoteNumber.disabled = isReadOnly
@@ -2596,7 +2613,7 @@
       }
 
       function toggleAnnotationMode (mode) {
-        if (currentLanguage === 'zh') return
+        if (isManualAnnotationReadOnly()) return
         setAnnotationMode(mode, !(annotationEnabled && annotationMode === mode))
       }
 
@@ -3021,6 +3038,11 @@
         const shouldRefreshImagePointSummary = !elements.currentTabImagePointSummaryDialog.hidden
         currentScreenshotTab = tab
         currentScreenshotTabId = tab.id
+        if (tab.id === QUESTIONNAIRE_SCREENSHOT_TAB_ID) {
+          currentLanguage = 'zh'
+          writeStorage(LANGUAGE_STORAGE_KEY, currentLanguage)
+        }
+        if (isManualAnnotationReadOnly()) setAnnotationEnabled(false)
         screenshotDirectory = tab.directory
         baselinePages = cloneScreenshotPages(tab.pages)
         reviewPages = cloneScreenshotPages(tab.reviewPages)
@@ -3034,6 +3056,7 @@
         writeStorage(SCREENSHOT_TAB_STORAGE_KEY, currentScreenshotTabId)
         writeStorage(PAGE_STORAGE_KEY, currentPage)
         elements.screenshotTabSelect.value = currentScreenshotTabId
+        renderLanguage()
         renderScreenshotThumbnails()
         renderPage()
         const bundledAnnotationLoad = loadBundledManualAnnotations(tab, {
@@ -3341,8 +3364,9 @@
         const imageMarkers = imagePointStrokes()
         const noteMarkers = notePointStrokes()
         const isEnglishSource = currentLanguage === 'en'
-        const isReadOnly = currentLanguage === 'zh'
-        const isTranslationReadOnly = currentLanguage !== 'en'
+        const isReadOnly = isManualAnnotationReadOnly()
+        const isTranslationReadOnly = isManualAnnotationTranslationReadOnly()
+        const isSourceEditable = !isTranslationReadOnly
         const currentLanguageLabel = languageLabels[currentLanguage]
         elements.chineseTextCount.textContent = `${markers.length} 个文本打点 · ${imageMarkers.length} 个图片打点 · ${noteMarkers.length} 个备注打点`
         syncScreenshotThumbnailAnnotationState()
@@ -3376,17 +3400,17 @@
           sourceField.className = 'translation-review-field'
           const sourceLabel = document.createElement('span')
           sourceLabel.className = 'translation-review-label'
-          sourceLabel.textContent = isEnglishSource ? '英文原文' : '英文原文（只读）'
+          sourceLabel.textContent = isSourceEditable ? '英文原文' : '英文原文（只读）'
           const sourceInput = document.createElement('textarea')
           sourceInput.className = 'translation-review-textarea manual-annotation-source-input'
           sourceInput.rows = 1
           sourceInput.value = review.sourceText
           sourceInput.lang = 'en'
           sourceInput.dir = 'auto'
-          sourceInput.placeholder = isEnglishSource ? '请输入该打点对应的英文原文' : '请先在英文页填写原文'
-          sourceInput.setAttribute('aria-label', `编号 ${stroke.number} 英文原文${isEnglishSource ? '' : '，只读'}`)
-          sourceInput.readOnly = !isEnglishSource
-          if (isEnglishSource) {
+          sourceInput.placeholder = isSourceEditable ? '请输入该打点对应的英文原文' : '请先在英文页填写原文'
+          sourceInput.setAttribute('aria-label', `编号 ${stroke.number} 英文原文${isSourceEditable ? '' : '，只读'}`)
+          sourceInput.readOnly = !isSourceEditable
+          if (isSourceEditable) {
             sourceInput.addEventListener('input', function () {
               resizeTextarea(sourceInput)
               updateManualAnnotationField(stroke, 'sourceText', sourceInput.value)
@@ -3411,6 +3435,12 @@
             translationInput.placeholder = `请输入${currentLanguageLabel}译文`
             translationInput.setAttribute('aria-label', `编号 ${stroke.number} ${currentLanguageLabel}译文${isTranslationReadOnly ? '，只读' : ''}`)
             translationInput.readOnly = isTranslationReadOnly
+            if (!isTranslationReadOnly) {
+              translationInput.addEventListener('input', function () {
+                resizeTextarea(translationInput)
+                updateManualAnnotationTranslation(stroke, currentLanguage, translationInput.value)
+              })
+            }
             translationField.append(translationLabel, translationInput)
           }
 
@@ -3563,8 +3593,9 @@
         const markerLabel = stroke.type === 'note-point' ? '备注打点' : '文本打点'
         const includesNote = stroke.type === 'note-point'
         const isEnglishSource = currentLanguage === 'en'
-        const isReadOnly = currentLanguage === 'zh'
-        const isTranslationReadOnly = currentLanguage !== 'en'
+        const isReadOnly = isManualAnnotationReadOnly()
+        const isTranslationReadOnly = isManualAnnotationTranslationReadOnly()
+        const isSourceEditable = !isTranslationReadOnly
         const currentLanguageLabel = languageLabels[currentLanguage]
         const section = document.createElement('section')
         section.className = 'manual-annotation-subitems'
@@ -3618,17 +3649,17 @@
           sourceField.className = 'translation-review-field'
           const sourceLabel = document.createElement('span')
           sourceLabel.className = 'translation-review-label'
-          sourceLabel.textContent = isEnglishSource ? '英文原文' : '英文原文（只读）'
+          sourceLabel.textContent = isSourceEditable ? '英文原文' : '英文原文（只读）'
           const sourceInput = document.createElement('textarea')
           sourceInput.className = 'translation-review-textarea manual-annotation-subitem-source-input'
           sourceInput.rows = 1
           sourceInput.value = subItem.sourceText
           sourceInput.lang = 'en'
           sourceInput.dir = 'auto'
-          sourceInput.placeholder = isEnglishSource ? '请输入该子项对应的英文原文' : '请先在英文页填写原文'
-          sourceInput.setAttribute('aria-label', `${markerLabel} ${stroke.number} 子项 ${subItemIndex + 1} 英文原文${isEnglishSource ? '' : '，只读'}`)
-          sourceInput.readOnly = !isEnglishSource
-          if (isEnglishSource) {
+          sourceInput.placeholder = isSourceEditable ? '请输入该子项对应的英文原文' : '请先在英文页填写原文'
+          sourceInput.setAttribute('aria-label', `${markerLabel} ${stroke.number} 子项 ${subItemIndex + 1} 英文原文${isSourceEditable ? '' : '，只读'}`)
+          sourceInput.readOnly = !isSourceEditable
+          if (isSourceEditable) {
             sourceInput.addEventListener('input', function () {
               resizeTextarea(sourceInput)
               updateManualAnnotationSubItemField(stroke, subItemIndex, 'sourceText', sourceInput.value)
@@ -3653,6 +3684,12 @@
             translationInput.placeholder = `请输入${currentLanguageLabel}译文`
             translationInput.setAttribute('aria-label', `${markerLabel} ${stroke.number} 子项 ${subItemIndex + 1} ${currentLanguageLabel}译文${isTranslationReadOnly ? '，只读' : ''}`)
             translationInput.readOnly = isTranslationReadOnly
+            if (!isTranslationReadOnly) {
+              translationInput.addEventListener('input', function () {
+                resizeTextarea(translationInput)
+                updateManualAnnotationSubItemTranslation(stroke, subItemIndex, currentLanguage, translationInput.value)
+              })
+            }
             translationField.append(translationLabel, translationInput)
           }
 
@@ -3940,7 +3977,7 @@
         button.className = 'manual-annotation-delete'
         button.textContent = '删除标注'
         button.setAttribute('aria-label', `删除${markerLabel} ${stroke.number}`)
-        button.disabled = currentLanguage === 'zh'
+        button.disabled = isManualAnnotationReadOnly()
         if (!button.disabled) {
           button.addEventListener('click', function () {
             deleteManualAnnotation(stroke)
@@ -4059,7 +4096,7 @@
       }
 
       function updateManualAnnotationActionState (markers = numberedPointStrokes(), imageMarkers = imagePointStrokes(), noteMarkers = notePointStrokes()) {
-        const isReadOnly = currentLanguage === 'zh'
+        const isReadOnly = isManualAnnotationReadOnly()
         elements.resetManualAnnotation.disabled = isReadOnly || (!markers.some(manualAnnotationHasContent) &&
           !imageMarkers.some(manualImageAnnotationHasContent) &&
           !noteMarkers.some(manualAnnotationHasContent)
@@ -5607,7 +5644,7 @@
         }
         if (!flushManualAnnotationAutoSave()) return
         currentLanguage = language
-        if (currentLanguage === 'zh') setAnnotationEnabled(false)
+        if (isManualAnnotationReadOnly()) setAnnotationEnabled(false)
         elements.manualAnnotationCheckResult.hidden = true
         writeStorage(LANGUAGE_STORAGE_KEY, currentLanguage)
         if (currentLanguage !== 'zh') {
