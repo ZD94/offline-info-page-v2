@@ -1,0 +1,4770 @@
+{
+  "metadata": {
+    "schemaVersion": 2,
+    "screenshotFolderName": "问卷tab",
+    "sourceLocale": "en",
+    "sourceLanguage": "英文",
+    "targetLocale": "en",
+    "targetLanguage": "英文",
+    "exportedAt": "2026-11-27T09:37:58.084Z",
+    "targetCount": 28,
+    "pointCount": 128,
+    "subItemCount": 59,
+    "imagePointCount": 4,
+    "notePointCount": 3
+  },
+  "targets": {
+    "questionnaire-tab-01::main": {
+      "pageName": "questionnaire-tab-01",
+      "pageTitle": "前置01-会员注册弹窗",
+      "variantId": null,
+      "imageRef": "assets/screenshots/问卷tab/前置01-会员注册弹窗.png?v=offline-info-page-v2-20261113-13",
+      "items": [
+        {
+          "number": 1,
+          "x": 0.7026127081870616,
+          "y": 0.5525176896152983,
+          "sourceText": "立即注册",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "register_email_bind_title",
+          "iosTranslationId": "",
+          "subItems": []
+        },
+        {
+          "number": 2,
+          "x": 0.24001991273986073,
+          "y": 0.6035673914709623,
+          "sourceText": "邮箱",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "register_email_bind_email_title",
+          "iosTranslationId": "",
+          "subItems": []
+        },
+        {
+          "number": 3,
+          "x": 0.23204410718287477,
+          "y": 0.6958912458837384,
+          "sourceText": "密码",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "register_email_bind_password_title",
+          "iosTranslationId": "",
+          "subItems": []
+        },
+        {
+          "number": 4,
+          "x": 0.42346201260217975,
+          "y": 0.7491131947965538,
+          "sourceText": "不能少于6个字符",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "register_email_bind_error_message_1",
+          "iosTranslationId": "",
+          "subItems": [
+            {
+              "sourceText": "邮箱绑定失败，请联系客服 help@onespax.com。",
+              "translation": "",
+              "translations": {},
+              "androidTranslationId": "register_email_bind_error_message_2",
+              "iosTranslationId": ""
+            }
+          ]
+        },
+        {
+          "number": 5,
+          "x": 0.769077278512492,
+          "y": 0.8023351437093693,
+          "sourceText": "继续",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "register_email_bind_continue",
+          "iosTranslationId": "",
+          "subItems": []
+        },
+        {
+          "number": 6,
+          "x": 0.3038256432215693,
+          "y": 0.8533848455650332,
+          "sourceText": "已有账号？登录",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "register_email_bind_already",
+          "iosTranslationId": "",
+          "subItems": []
+        },
+        {
+          "number": 7,
+          "x": 0.814273272010686,
+          "y": 0.658248905472031,
+          "sourceText": "该邮箱已注册，是否直接登录此账号？",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "register_email_duplicate_title",
+          "iosTranslationId": "",
+          "subItems": [
+            {
+              "sourceText": "请放心，\\n你的会员权益将转移至该账号。",
+              "translation": "",
+              "translations": {},
+              "androidTranslationId": "register_email_duplicate_desc",
+              "iosTranslationId": ""
+            },
+            {
+              "sourceText": "是",
+              "translation": "",
+              "translations": {},
+              "androidTranslationId": "register_email_duplicate_yes",
+              "iosTranslationId": ""
+            },
+            {
+              "sourceText": "尝试绑定其他邮箱",
+              "translation": "",
+              "translations": {},
+              "androidTranslationId": "register_email_duplicate_login",
+              "iosTranslationId": ""
+            }
+          ]
+        }
+      ],
+      "imageItems": [],
+      "noteItems": []
+    },
+    "questionnaire-tab-02::main": {
+      "pageName": "questionnaire-tab-02",
+      "pageTitle": "前置02-登录",
+      "variantId": null,
+      "imageRef": "assets/screenshots/问卷tab/前置02-登录.png?v=offline-info-page-v2-20261113-13",
+      "items": [
+        {
+          "number": 1,
+          "x": 0.6494412661189711,
+          "y": 0.11530301672377918,
+          "sourceText": "登录",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "splash_email_log_in",
+          "iosTranslationId": "",
+          "subItems": []
+        },
+        {
+          "number": 2,
+          "x": 0.40219343577494354,
+          "y": 0.20090623568647215,
+          "sourceText": "邮箱地址",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "splash_email_address",
+          "iosTranslationId": "",
+          "subItems": []
+        },
+        {
+          "number": 3,
+          "x": 0.271922777980715,
+          "y": 0.2929416044889994,
+          "sourceText": "密码",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "splash_email_password",
+          "iosTranslationId": "",
+          "subItems": []
+        },
+        {
+          "number": 4,
+          "x": 0.8780790024923946,
+          "y": 0.3852655318253373,
+          "sourceText": "忘记密码？",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "splash_email_forgot_password",
+          "iosTranslationId": "",
+          "subItems": []
+        },
+        {
+          "number": 5,
+          "x": 0.43675478387242994,
+          "y": 0.7621641058707186,
+          "sourceText": "登录",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "splash_email_log_in",
+          "iosTranslationId": "",
+          "subItems": []
+        },
+        {
+          "number": 6,
+          "x": 0.6494412661189711,
+          "y": 0.19756290915131633,
+          "sourceText": "邮箱无效",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "splash_email_not_valid",
+          "iosTranslationId": "",
+          "subItems": []
+        },
+        {
+          "number": 7,
+          "x": 0.7478087016852557,
+          "y": 0.3037862861262413,
+          "sourceText": "密码长度至少6位且不能包含特殊符号",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "splash_email_password_tips",
+          "iosTranslationId": "",
+          "subItems": []
+        },
+        {
+          "number": 8,
+          "x": 0.3437046710064992,
+          "y": 0.3982824605197306,
+          "sourceText": "验证错误",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "splash_email_code_error",
+          "iosTranslationId": "",
+          "subItems": [
+            {
+              "sourceText": "登录失败，请重试！",
+              "translation": "",
+              "translations": {},
+              "androidTranslationId": "splash_email_connect_error",
+              "iosTranslationId": ""
+            },
+            {
+              "sourceText": "邮箱或密码无效",
+              "translation": "",
+              "translations": {},
+              "androidTranslationId": "splash_email_invalid_or_password",
+              "iosTranslationId": ""
+            }
+          ]
+        }
+      ],
+      "imageItems": [],
+      "noteItems": []
+    },
+    "questionnaire-tab-03::main": {
+      "pageName": "questionnaire-tab-03",
+      "pageTitle": "前置03-会员成功",
+      "variantId": null,
+      "imageRef": "assets/screenshots/问卷tab/前置03-会员成功.png?v=offline-info-page-v2-20261113-13",
+      "items": [
+        {
+          "number": 1,
+          "x": 0.6940326618931004,
+          "y": 0.15439699039361188,
+          "sourceText": "您好。您已成为尊贵的SPAX会员。",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "question_page_pay_success_title",
+          "iosTranslationId": "",
+          "subItems": []
+        },
+        {
+          "number": 2,
+          "x": 0.8356568059133775,
+          "y": 0.22153203584127304,
+          "sourceText": "定制训练计划已添加到日程中。",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "question_page_pay_course_title",
+          "iosTranslationId": "",
+          "subItems": []
+        },
+        {
+          "number": 3,
+          "x": 0.8805044303898771,
+          "y": 0.5644537461005199,
+          "sourceText": "现在开始锻炼吧，爱上运动。\\n让今天成为更美好、更健康生活的起点。",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "question_page_pay_course_tip",
+          "iosTranslationId": "",
+          "subItems": []
+        },
+        {
+          "number": 4,
+          "x": 0.7058345682451828,
+          "y": 0.6339645931834378,
+          "sourceText": "会员可享所有课程、计划和训练营。",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "question_page_pay_member_benefits",
+          "iosTranslationId": "",
+          "subItems": []
+        },
+        {
+          "number": 5,
+          "x": 0.8191339468511689,
+          "y": 0.8055696473165823,
+          "sourceText": "SPAX将始终陪伴您的变美之旅。",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "question_page_pay_bottom_tip",
+          "iosTranslationId": "",
+          "subItems": []
+        },
+        {
+          "number": 6,
+          "x": 0.21487069993551677,
+          "y": 0.8555306825946953,
+          "sourceText": "查看我的专属计划。",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "question_page_pay_success_next",
+          "iosTranslationId": "",
+          "subItems": []
+        }
+      ],
+      "imageItems": [],
+      "noteItems": []
+    },
+    "questionnaire-tab-06::main": {
+      "pageName": "questionnaire-tab-06",
+      "pageTitle": "0",
+      "variantId": null,
+      "imageRef": "assets/screenshots/问卷tab/0.png?v=offline-info-page-v2-20261113-13",
+      "items": [],
+      "imageItems": [
+        {
+          "number": 1,
+          "x": 0.8273985044227987,
+          "y": 0.4509121480263105,
+          "androidResourceId": "ic_spax_slogon",
+          "iosResourceId": ""
+        }
+      ],
+      "noteItems": []
+    },
+    "questionnaire-tab-07::main": {
+      "pageName": "questionnaire-tab-07",
+      "pageTitle": "1",
+      "variantId": null,
+      "imageRef": "assets/screenshots/问卷tab/1.jpg?v=offline-info-page-v2-20261113-13",
+      "items": [],
+      "imageItems": [
+        {
+          "number": 1,
+          "x": 0.6428706502383885,
+          "y": 0.4628516751184419,
+          "androidResourceId": "spalsh_bg",
+          "iosResourceId": ""
+        }
+      ],
+      "noteItems": []
+    },
+    "questionnaire-tab-08::main": {
+      "pageName": "questionnaire-tab-08",
+      "pageTitle": "2",
+      "variantId": null,
+      "imageRef": "assets/screenshots/问卷tab/2.png?v=offline-info-page-v2-20261113-13",
+      "items": [
+        {
+          "number": 1,
+          "x": 0.7827140341378389,
+          "y": 0.602969828024362,
+          "sourceText": "欢迎来到SPAX",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "question_robot_welcome",
+          "iosTranslationId": "",
+          "subItems": []
+        }
+      ],
+      "imageItems": [],
+      "noteItems": []
+    },
+    "questionnaire-tab-09::main": {
+      "pageName": "questionnaire-tab-09",
+      "pageTitle": "3",
+      "variantId": null,
+      "imageRef": "assets/screenshots/问卷tab/3.png?v=offline-info-page-v2-20261113-13",
+      "items": [
+        {
+          "number": 1,
+          "x": 0.8015285147003722,
+          "y": 0.6192617118925692,
+          "sourceText": "下面将会问你几个问题，\\n来定制你的个人计划！",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "question_robot_intro",
+          "iosTranslationId": "",
+          "subItems": []
+        }
+      ],
+      "imageItems": [],
+      "noteItems": []
+    },
+    "questionnaire-tab-10::main": {
+      "pageName": "questionnaire-tab-10",
+      "pageTitle": "4",
+      "variantId": null,
+      "imageRef": "assets/screenshots/问卷tab/4.png?v=offline-info-page-v2-20261113-13",
+      "items": [
+        {
+          "number": 1,
+          "x": 0.7051040649705591,
+          "y": 0.4487399017052888,
+          "sourceText": "第一部分",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "question_part1_title",
+          "iosTranslationId": "",
+          "subItems": []
+        },
+        {
+          "number": 2,
+          "x": 0.665123372724119,
+          "y": 0.5166737716114409,
+          "sourceText": "目标",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "question_part1_desc",
+          "iosTranslationId": "",
+          "subItems": []
+        }
+      ],
+      "imageItems": [],
+      "noteItems": []
+    },
+    "questionnaire-tab-11::main": {
+      "pageName": "questionnaire-tab-11",
+      "pageTitle": "5",
+      "variantId": null,
+      "imageRef": "assets/screenshots/问卷tab/5.png?v=offline-info-page-v2-20261113-13",
+      "items": [
+        {
+          "number": 1,
+          "x": 0.7192150832903457,
+          "y": 0.17612214982454458,
+          "sourceText": "你的性别？",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "question_gender_title",
+          "iosTranslationId": "",
+          "subItems": []
+        },
+        {
+          "number": 2,
+          "x": 0.8603240033051186,
+          "y": 0.24977514782198562,
+          "sourceText": "根据男女不同体质，科学定制你的专属方案",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "question_gender_desc",
+          "iosTranslationId": "",
+          "subItems": []
+        },
+        {
+          "number": 3,
+          "x": 0.2653142396893075,
+          "y": 0.7534492768926049,
+          "sourceText": "男",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "question_gender_male",
+          "iosTranslationId": "",
+          "subItems": []
+        },
+        {
+          "number": 4,
+          "x": 0.7450850730127722,
+          "y": 0.7436742049085519,
+          "sourceText": "女",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "question_gender_female",
+          "iosTranslationId": "",
+          "subItems": []
+        },
+        {
+          "number": 5,
+          "x": 0.6956968246892925,
+          "y": 0.07894779827168269,
+          "sourceText": "目标",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "question_part1_desc",
+          "iosTranslationId": "",
+          "subItems": []
+        }
+      ],
+      "imageItems": [],
+      "noteItems": []
+    },
+    "questionnaire-tab-12::main": {
+      "pageName": "questionnaire-tab-12",
+      "pageTitle": "6",
+      "variantId": null,
+      "imageRef": "assets/screenshots/问卷tab/6.png?v=offline-info-page-v2-20261113-13",
+      "items": [
+        {
+          "number": 1,
+          "x": 0.8556205410623717,
+          "y": 0.17394990350352288,
+          "sourceText": "你的健身设备有？\n",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "question_equipment_desc",
+          "iosTranslationId": "",
+          "subItems": []
+        },
+        {
+          "number": 2,
+          "x": 0.6463085763658127,
+          "y": 0.23210862850453284,
+          "sourceText": "（可多选）",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "question_equipment_select_more",
+          "iosTranslationId": "",
+          "subItems": []
+        },
+        {
+          "number": 3,
+          "x": 0.251203537165294,
+          "y": 0.2809842801091541,
+          "sourceText": "跑步机",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "question_equipment_treadmill",
+          "iosTranslationId": "",
+          "subItems": []
+        },
+        {
+          "number": 4,
+          "x": 0.9261750010697581,
+          "y": 0.2701230485040457,
+          "sourceText": "哑铃",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "question_equipment_dumbbell",
+          "iosTranslationId": "",
+          "subItems": []
+        },
+        {
+          "number": 5,
+          "x": 0.3805534857774268,
+          "y": 0.44716159765439106,
+          "sourceText": "动感单车",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "question_equipment_cycle",
+          "iosTranslationId": "",
+          "subItems": []
+        },
+        {
+          "number": 6,
+          "x": 0.874435021624905,
+          "y": 0.4037165983128685,
+          "sourceText": "普拉提",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "question_equipment_pilates",
+          "iosTranslationId": "",
+          "subItems": []
+        },
+        {
+          "number": 7,
+          "x": 0.40171969746133357,
+          "y": 0.5622910172739851,
+          "sourceText": "椭圆机",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "question_equipment_elliptical",
+          "iosTranslationId": "",
+          "subItems": []
+        },
+        {
+          "number": 8,
+          "x": 0.874435021624905,
+          "y": 0.5546881186898647,
+          "sourceText": "桌下椭圆机",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "question_equipment_desk_ellip",
+          "iosTranslationId": "",
+          "subItems": []
+        },
+        {
+          "number": 9,
+          "x": 0.4417007055035466,
+          "y": 0.6698175383094587,
+          "sourceText": "划船机",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "question_equipment_rowing",
+          "iosTranslationId": "",
+          "subItems": []
+        },
+        {
+          "number": 10,
+          "x": 0.862676050222265,
+          "y": 0.6578701470832949,
+          "sourceText": "深蹲骑马机",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "question_equipment_row_ride",
+          "iosTranslationId": "",
+          "subItems": []
+        },
+        {
+          "number": 11,
+          "x": 0.41112693774260023,
+          "y": 0.7740856534028553,
+          "sourceText": "健身垫",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "question_equipment_mat",
+          "iosTranslationId": "",
+          "subItems": []
+        },
+        {
+          "number": 12,
+          "x": 0.8673795124650118,
+          "y": 0.7805006674467279,
+          "sourceText": "其他",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "question_equipment_others",
+          "iosTranslationId": "",
+          "subItems": []
+        },
+        {
+          "number": 13,
+          "x": 0.8579722721837452,
+          "y": 0.8729231891542423,
+          "sourceText": "下一步",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "question_next",
+          "iosTranslationId": "",
+          "subItems": []
+        },
+        {
+          "number": 14,
+          "x": 0.749788535255519,
+          "y": 0.9478659424533017,
+          "sourceText": "还没有健身设备",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "question_equipment_not_any",
+          "iosTranslationId": "",
+          "subItems": []
+        }
+      ],
+      "imageItems": [],
+      "noteItems": [
+        {
+          "number": 1,
+          "x": 0.11009430135474807,
+          "y": 0.9308781726325112,
+          "sourceText": "输入你的健身设备",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "question_equipment_other_title",
+          "iosTranslationId": "",
+          "note": "",
+          "subItems": [
+            {
+              "sourceText": "例如：壶铃、健身凳",
+              "translation": "",
+              "translations": {},
+              "androidTranslationId": "question_equipment_other_placeholder",
+              "iosTranslationId": "",
+              "note": ""
+            }
+          ]
+        }
+      ]
+    },
+    "questionnaire-tab-13::main": {
+      "pageName": "questionnaire-tab-13",
+      "pageTitle": "7",
+      "variantId": null,
+      "imageRef": "assets/screenshots/问卷tab/7.png?v=offline-info-page-v2-20261113-13",
+      "items": [
+        {
+          "number": 1,
+          "x": 0.8085840238602654,
+          "y": 0.18589729472968664,
+          "sourceText": "你购买%1$s的动力是？",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "question_target_select_title_format",
+          "iosTranslationId": "",
+          "subItems": [
+            {
+              "sourceText": "你运动的动力是？",
+              "translation": "",
+              "translations": {},
+              "androidTranslationId": "question_buy_device_motivation",
+              "iosTranslationId": ""
+            }
+          ]
+        },
+        {
+          "number": 2,
+          "x": 0.38290521689880025,
+          "y": 0.30162072954049357,
+          "sourceText": "减脂塑形",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "question_target_select_1_title",
+          "iosTranslationId": "",
+          "subItems": []
+        },
+        {
+          "number": 3,
+          "x": 0.5475323955146263,
+          "y": 0.35266862746613653,
+          "sourceText": "通过%1$s减肥",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "question_target_select_1_desc_format",
+          "iosTranslationId": "",
+          "subItems": [
+            {
+              "sourceText": "通过运动快速减肥",
+              "translation": "",
+              "translations": {},
+              "androidTranslationId": "question_target_select_1_desc",
+              "iosTranslationId": ""
+            }
+          ]
+        },
+        {
+          "number": 4,
+          "x": 0.3899607260586935,
+          "y": 0.46236739482263184,
+          "sourceText": "力量提升",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "question_target_select_2_title",
+          "iosTranslationId": "",
+          "subItems": []
+        },
+        {
+          "number": 5,
+          "x": 0.5828096255183195,
+          "y": 0.5047263803852771,
+          "sourceText": "让自己肌肉更有力量线条",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "question_target_select_2_desc",
+          "iosTranslationId": "",
+          "subItems": []
+        },
+        {
+          "number": 6,
+          "x": 0.4158307157811201,
+          "y": 0.603563916136664,
+          "sourceText": "保持健康",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "question_target_select_3_title",
+          "iosTranslationId": "",
+          "subItems": []
+        },
+        {
+          "number": 7,
+          "x": 0.5451806643932529,
+          "y": 0.6654731185885044,
+          "sourceText": "利用%1$s增强体质提升免疫力",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "question_target_select_3_desc_format",
+          "iosTranslationId": "",
+          "subItems": [
+            {
+              "sourceText": "增强体质提升免疫力",
+              "translation": "",
+              "translations": {},
+              "androidTranslationId": "question_target_select_3_desc",
+              "iosTranslationId": ""
+            }
+          ]
+        }
+      ],
+      "imageItems": [],
+      "noteItems": []
+    },
+    "questionnaire-tab-14::main": {
+      "pageName": "questionnaire-tab-14",
+      "pageTitle": "8",
+      "variantId": null,
+      "imageRef": "assets/screenshots/问卷tab/8.png?v=offline-info-page-v2-20261113-13",
+      "items": [
+        {
+          "number": 1,
+          "x": 0.9003050113473317,
+          "y": 0.1793805557666216,
+          "sourceText": "你想通过运动收获什么？",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "question_sport_get_title",
+          "iosTranslationId": "",
+          "subItems": []
+        },
+        {
+          "number": 2,
+          "x": 0.625142364681906,
+          "y": 0.30190920536868393,
+          "sourceText": "减压放松",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "question_sport_get_item1",
+          "iosTranslationId": "",
+          "subItems": []
+        },
+        {
+          "number": 3,
+          "x": 0.6604195946855993,
+          "y": 0.39176920708670476,
+          "sourceText": "提升免疫力",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "question_sport_get_item2",
+          "iosTranslationId": "",
+          "subItems": []
+        },
+        {
+          "number": 4,
+          "x": 0.7004006027278123,
+          "y": 0.5047263803852771,
+          "sourceText": "更自信",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "question_sport_get_item3",
+          "iosTranslationId": "",
+          "subItems": []
+        },
+        {
+          "number": 5,
+          "x": 0.5804578943969462,
+          "y": 0.5894442056683896,
+          "sourceText": "身材更有型",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "question_sport_get_item4",
+          "iosTranslationId": "",
+          "subItems": []
+        },
+        {
+          "number": 6,
+          "x": 0.6721785660882393,
+          "y": 0.6871956547198101,
+          "sourceText": "更年轻有活力",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "question_sport_get_item5",
+          "iosTranslationId": "",
+          "subItems": []
+        },
+        {
+          "number": 7,
+          "x": 0.6721785660882393,
+          "y": 0.7871192771711635,
+          "sourceText": "改善亚健康",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "question_sport_get_item6",
+          "iosTranslationId": "",
+          "subItems": []
+        }
+      ],
+      "imageItems": [],
+      "noteItems": []
+    },
+    "questionnaire-tab-15::main": {
+      "pageName": "questionnaire-tab-15",
+      "pageTitle": "9",
+      "variantId": null,
+      "imageRef": "assets/screenshots/问卷tab/9.png?v=offline-info-page-v2-20261113-13",
+      "items": [
+        {
+          "number": 1,
+          "x": 0.8485650319024785,
+          "y": 0.17720830944559993,
+          "sourceText": "你想锻炼的部位？",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "question_focus_body_title",
+          "iosTranslationId": "",
+          "subItems": []
+        },
+        {
+          "number": 2,
+          "x": 0.7944733213362519,
+          "y": 0.31168435027382596,
+          "sourceText": "全身",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "question_focus_1",
+          "iosTranslationId": "",
+          "subItems": []
+        },
+        {
+          "number": 3,
+          "x": 0.5334213771948398,
+          "y": 0.4124055835969552,
+          "sourceText": "上肢",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "question_focus_2",
+          "iosTranslationId": "",
+          "subItems": []
+        },
+        {
+          "number": 4,
+          "x": 0.47932966662861326,
+          "y": 0.4927789891591134,
+          "sourceText": "胸肌",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "question_focus_3",
+          "iosTranslationId": "",
+          "subItems": []
+        },
+        {
+          "number": 5,
+          "x": 0.5428289332718794,
+          "y": 0.5601188438740524,
+          "sourceText": "腰腹",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "question_focus_4",
+          "iosTranslationId": "",
+          "subItems": []
+        },
+        {
+          "number": 6,
+          "x": 0.5075513874724132,
+          "y": 0.6502672484991746,
+          "sourceText": "臀腿",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "question_focus_5",
+          "iosTranslationId": "",
+          "subItems": []
+        },
+        {
+          "number": 7,
+          "x": 0.7403812949742524,
+          "y": 0.9076792761327671,
+          "sourceText": "下一步",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "question_next",
+          "iosTranslationId": "",
+          "subItems": []
+        }
+      ],
+      "imageItems": [],
+      "noteItems": []
+    },
+    "questionnaire-tab-16::main": {
+      "pageName": "questionnaire-tab-16",
+      "pageTitle": "10",
+      "variantId": null,
+      "imageRef": "assets/screenshots/问卷tab/10.png?v=offline-info-page-v2-20261113-13",
+      "items": [
+        {
+          "number": 1,
+          "x": 0.7215668144117191,
+          "y": 0.4541705539683875,
+          "sourceText": "第二部分",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "question_part2_title",
+          "iosTranslationId": "",
+          "subItems": []
+        },
+        {
+          "number": 2,
+          "x": 0.7944733213362519,
+          "y": 0.5354263776288599,
+          "sourceText": "身体数据",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "question_part2_desc",
+          "iosTranslationId": "",
+          "subItems": []
+        }
+      ],
+      "imageItems": [],
+      "noteItems": []
+    },
+    "questionnaire-tab-17::main": {
+      "pageName": "questionnaire-tab-17",
+      "pageTitle": "11",
+      "variantId": null,
+      "imageRef": "assets/screenshots/问卷tab/11.png?v=offline-info-page-v2-20261113-13",
+      "items": [
+        {
+          "number": 1,
+          "x": 0.7333261016101321,
+          "y": 0.1880695410507083,
+          "sourceText": "你的年龄？",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "question_age_title",
+          "iosTranslationId": "",
+          "subItems": []
+        },
+        {
+          "number": 2,
+          "x": 0.8838422619061717,
+          "y": 0.24868898820093027,
+          "sourceText": "年龄信息有助于更准确评估你的代谢水平",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "question_age_desc",
+          "iosTranslationId": "",
+          "subItems": []
+        },
+        {
+          "number": 3,
+          "x": 0.7591960913325587,
+          "y": 0.5894442056683896,
+          "sourceText": "岁",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "question_age_years_old",
+          "iosTranslationId": "",
+          "subItems": []
+        }
+      ],
+      "imageItems": [],
+      "noteItems": []
+    },
+    "questionnaire-tab-18::main": {
+      "pageName": "questionnaire-tab-18",
+      "pageTitle": "12",
+      "variantId": null,
+      "imageRef": "assets/screenshots/问卷tab/12.png?v=offline-info-page-v2-20261113-13",
+      "items": [
+        {
+          "number": 1,
+          "x": 0.8321022824613186,
+          "y": 0.2315146133133199,
+          "sourceText": "你有很大的潜力去实\\n现你的目标!",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "question_potential_title",
+          "iosTranslationId": "",
+          "subItems": []
+        },
+        {
+          "number": 2,
+          "x": 0.8109360707774118,
+          "y": 0.7743742021521347,
+          "sourceText": "<![CDATA[根据SPAX历史数据。对于<b><font color=#000000>%1$s性在%2$s岁时</font></b>，刚开始减肥通常会有所延迟，但7天后，你会看到明显的效果!]]>",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "question_potential_tips",
+          "iosTranslationId": "",
+          "subItems": []
+        }
+      ],
+      "imageItems": [
+        {
+          "number": 1,
+          "x": 0.6086796152407461,
+          "y": 0.4662198159559218,
+          "androidResourceId": "lottie_chart/anim2.json",
+          "iosResourceId": ""
+        }
+      ],
+      "noteItems": []
+    },
+    "questionnaire-tab-19::main": {
+      "pageName": "questionnaire-tab-19",
+      "pageTitle": "13",
+      "variantId": null,
+      "imageRef": "assets/screenshots/问卷tab/13.png?v=offline-info-page-v2-20261113-13",
+      "items": [
+        {
+          "number": 1,
+          "x": 0.7333261016101321,
+          "y": 0.19024178737172998,
+          "sourceText": "你的身高？",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "question_height_title",
+          "iosTranslationId": "",
+          "subItems": []
+        },
+        {
+          "number": 2,
+          "x": 0.8132878018987852,
+          "y": 0.27881203378813246,
+          "sourceText": "身高有助于我们更精准的计算你的BMI",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "question_height_desc",
+          "iosTranslationId": "",
+          "subItems": []
+        }
+      ],
+      "imageItems": [],
+      "noteItems": []
+    },
+    "questionnaire-tab-20::main": {
+      "pageName": "questionnaire-tab-20",
+      "pageTitle": "14",
+      "variantId": null,
+      "imageRef": "assets/screenshots/问卷tab/14.png?v=offline-info-page-v2-20261113-13",
+      "items": [
+        {
+          "number": 1,
+          "x": 0.7638995535753055,
+          "y": 0.18698345435074198,
+          "sourceText": "你的身高？",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "question_height_title",
+          "iosTranslationId": "",
+          "subItems": []
+        },
+        {
+          "number": 2,
+          "x": 0.347627986895107,
+          "y": 0.5962494204596449,
+          "sourceText": "你的BMI",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "question_weight_bmi",
+          "iosTranslationId": "",
+          "subItems": []
+        },
+        {
+          "number": 3,
+          "x": 0.09363155191358817,
+          "y": 0.718421704699633,
+          "sourceText": "偏低",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "question_bmi_too_low",
+          "iosTranslationId": "",
+          "subItems": []
+        },
+        {
+          "number": 4,
+          "x": 0.5099034343895597,
+          "y": 0.7276368156410485,
+          "sourceText": "正常",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "question_bmi_normal",
+          "iosTranslationId": "",
+          "subItems": []
+        },
+        {
+          "number": 5,
+          "x": 0.9332305102296514,
+          "y": 0.70565971198795,
+          "sourceText": "肥胖",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "question_bmi_too_high",
+          "iosTranslationId": "",
+          "subItems": []
+        },
+        {
+          "number": 6,
+          "x": 0.8368060604998384,
+          "y": 0.5579465246319417,
+          "sourceText": "偏高",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "question_bmi_part_03_tip",
+          "iosTranslationId": "",
+          "subItems": [
+            {
+              "sourceText": "超重",
+              "translation": "",
+              "translations": {},
+              "androidTranslationId": "question_bmi_part_04_tip",
+              "iosTranslationId": ""
+            },
+            {
+              "sourceText": "严重超重",
+              "translation": "",
+              "translations": {},
+              "androidTranslationId": "question_bmi_part_05_tip",
+              "iosTranslationId": ""
+            }
+          ]
+        },
+        {
+          "number": 7,
+          "x": 0.6580678635642259,
+          "y": 0.7947221757552838,
+          "sourceText": "稍微锻炼一下就能拥有完美身材，现在就运动起来吧!",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "question_bmi_part_01_desc",
+          "iosTranslationId": "",
+          "subItems": [
+            {
+              "sourceText": "正常，很不错，请继续保持!",
+              "translation": "",
+              "translations": {},
+              "androidTranslationId": "question_bmi_part_02_desc",
+              "iosTranslationId": ""
+            },
+            {
+              "sourceText": "你只需要多做些流汗的运动，即可看到更完美的自己！",
+              "translation": "",
+              "translations": {},
+              "androidTranslationId": "question_bmi_part_03_desc",
+              "iosTranslationId": ""
+            },
+            {
+              "sourceText": "即使现在体重超标，跟随 SPAX 运动计划，也能轻松减脂，重回理想状态！",
+              "translation": "",
+              "translations": {},
+              "androidTranslationId": "question_bmi_part_04_desc",
+              "iosTranslationId": ""
+            },
+            {
+              "sourceText": "不用担心！SPAX运动计划为超重人群量身打造多样化减脂方案，助你轻松塑造理想身材，梦想触手可及！",
+              "translation": "",
+              "translations": {},
+              "androidTranslationId": "question_bmi_part_05_desc",
+              "iosTranslationId": ""
+            }
+          ]
+        }
+      ],
+      "imageItems": [],
+      "noteItems": []
+    },
+    "questionnaire-tab-21::main": {
+      "pageName": "questionnaire-tab-21",
+      "pageTitle": "15",
+      "variantId": null,
+      "imageRef": "assets/screenshots/问卷tab/15.jpg?v=offline-info-page-v2-20261113-13",
+      "items": [
+        {
+          "number": 1,
+          "x": 0.8383678518492832,
+          "y": 0.20109967509102403,
+          "sourceText": "question_warning_bmi_reached",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "你的 BMI：%1$s",
+          "iosTranslationId": "",
+          "subItems": []
+        },
+        {
+          "number": 2,
+          "x": 0.6597655021390391,
+          "y": 0.2541153228887315,
+          "sourceText": "偏低",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "question_bmi_too_low",
+          "iosTranslationId": "",
+          "subItems": [
+            {
+              "sourceText": "正常",
+              "translation": "",
+              "translations": {},
+              "androidTranslationId": "question_bmi_normal",
+              "iosTranslationId": ""
+            },
+            {
+              "sourceText": "偏高",
+              "translation": "",
+              "translations": {},
+              "androidTranslationId": "question_bmi_part_03_tip",
+              "iosTranslationId": ""
+            },
+            {
+              "sourceText": "超重",
+              "translation": "",
+              "translations": {},
+              "androidTranslationId": "question_bmi_part_04_tip",
+              "iosTranslationId": ""
+            },
+            {
+              "sourceText": "严重超重",
+              "translation": "",
+              "translations": {},
+              "androidTranslationId": "question_bmi_part_05_tip",
+              "iosTranslationId": ""
+            }
+          ]
+        },
+        {
+          "number": 3,
+          "x": 0.32186878821058174,
+          "y": 0.3005633714696857,
+          "sourceText": "增肌",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "question_bmi_warning_popup_part_01_thin",
+          "iosTranslationId": "",
+          "subItems": [
+            {
+              "sourceText": "提升力量",
+              "translation": "",
+              "translations": {},
+              "androidTranslationId": "question_bmi_warning_popup_part_01_normal",
+              "iosTranslationId": ""
+            },
+            {
+              "sourceText": "心脏疾病\\n风险 +30%",
+              "translation": "",
+              "translations": {},
+              "androidTranslationId": "question_bmi_warning_popup_part_01_fat",
+              "iosTranslationId": ""
+            }
+          ]
+        },
+        {
+          "number": 4,
+          "x": 0.8094050633998512,
+          "y": 0.3809014308114222,
+          "sourceText": "为身体补充能量",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "question_bmi_warning_popup_part_02_thin",
+          "iosTranslationId": "",
+          "subItems": [
+            {
+              "sourceText": "提升耐力",
+              "translation": "",
+              "translations": {},
+              "androidTranslationId": "question_bmi_warning_popup_part_02_normal",
+              "iosTranslationId": ""
+            },
+            {
+              "sourceText": "高血压\\n风险+30%",
+              "translation": "",
+              "translations": {},
+              "androidTranslationId": "",
+              "iosTranslationId": ""
+            }
+          ]
+        },
+        {
+          "number": 5,
+          "x": 0.42806481496635435,
+          "y": 0.491684548436901,
+          "sourceText": "提升耐力",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "question_bmi_warning_popup_part_03_thin",
+          "iosTranslationId": "",
+          "subItems": [
+            {
+              "sourceText": "维护心脏健康",
+              "translation": "",
+              "translations": {},
+              "androidTranslationId": "question_bmi_warning_popup_part_03_normal",
+              "iosTranslationId": ""
+            },
+            {
+              "sourceText": "2 型糖尿病\\n风险+ 30%",
+              "translation": "",
+              "translations": {},
+              "androidTranslationId": "question_bmi_warning_popup_part_03_fat",
+              "iosTranslationId": ""
+            }
+          ]
+        },
+        {
+          "number": 6,
+          "x": 0.8407813095252178,
+          "y": 0.5394731555416132,
+          "sourceText": "提升体能",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "question_bmi_warning_popup_part_04_thin",
+          "iosTranslationId": "",
+          "subItems": [
+            {
+              "sourceText": "增加日常活动",
+              "translation": "",
+              "translations": {},
+              "androidTranslationId": "question_bmi_warning_popup_part_04_normal",
+              "iosTranslationId": ""
+            },
+            {
+              "sourceText": "中风\\n风险 +30%",
+              "translation": "",
+              "translations": {},
+              "androidTranslationId": "question_bmi_warning_popup_part_04_fat",
+              "iosTranslationId": ""
+            }
+          ]
+        },
+        {
+          "number": 7,
+          "x": 0.6742465722792008,
+          "y": 0.6713334641515444,
+          "sourceText": "增强力量，为进步注入能量。",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "question_bmi_warning_popup_part_06_thin",
+          "iosTranslationId": "",
+          "subItems": [
+            {
+              "sourceText": "让接下来的每一步都更有价值。",
+              "translation": "",
+              "translations": {},
+              "androidTranslationId": "question_bmi_warning_popup_part_06_normal",
+              "iosTranslationId": ""
+            },
+            {
+              "sourceText": "BMI 每升高一个等级，患病风险就会增加至原来的 3 倍。来源：世界卫生组织（WHO）。",
+              "translation": "",
+              "translations": {},
+              "androidTranslationId": "question_bmi_warning_popup_part_06_fat",
+              "iosTranslationId": ""
+            }
+          ]
+        },
+        {
+          "number": 8,
+          "x": 0.8069916057239166,
+          "y": 0.7241116119975612,
+          "sourceText": "获取为你量身定制的力量训练课程和营养建议。",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "question_bmi_warning_popup_part_08_thin",
+          "iosTranslationId": "",
+          "subItems": [
+            {
+              "sourceText": "获取符合你目标的训练课程和营养建议。",
+              "translation": "",
+              "translations": {},
+              "androidTranslationId": "question_bmi_warning_popup_part_08_normal",
+              "iosTranslationId": ""
+            },
+            {
+              "sourceText": "的成年人表示曾因体重而遭受偏见。你并不孤单。",
+              "translation": "",
+              "translations": {},
+              "androidTranslationId": "question_bmi_warning_popup_part_08_fat",
+              "iosTranslationId": ""
+            }
+          ]
+        }
+      ],
+      "imageItems": [],
+      "noteItems": [
+        {
+          "number": 1,
+          "x": 0.06844665786993158,
+          "y": 0.653514550827943,
+          "sourceText": "3 倍",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "question_bmi_warning_popup_part_05_fat",
+          "iosTranslationId": "",
+          "note": "",
+          "subItems": []
+        },
+        {
+          "number": 2,
+          "x": 0.07327357322180071,
+          "y": 0.7371448684806646,
+          "sourceText": "50%",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "question_bmi_warning_popup_part_07_fat",
+          "iosTranslationId": "",
+          "note": "",
+          "subItems": []
+        }
+      ]
+    },
+    "questionnaire-tab-22::main": {
+      "pageName": "questionnaire-tab-22",
+      "pageTitle": "16",
+      "variantId": null,
+      "imageRef": "assets/screenshots/问卷tab/16.png?v=offline-info-page-v2-20261113-13",
+      "items": [
+        {
+          "number": 1,
+          "x": 0.8156395330201587,
+          "y": 0.18915570067176365,
+          "sourceText": "你的目标体重？",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "question_target_weight_desc",
+          "iosTranslationId": "",
+          "subItems": []
+        },
+        {
+          "number": 2,
+          "x": 0.7968250524576254,
+          "y": 0.6190581162120061,
+          "sourceText": "减重%1$s",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "question_target_down_percent",
+          "iosTranslationId": "",
+          "subItems": [
+            {
+              "sourceText": "增肌%1$s",
+              "translation": "",
+              "translations": {},
+              "androidTranslationId": "question_target_up_percent",
+              "iosTranslationId": ""
+            }
+          ]
+        },
+        {
+          "number": 3,
+          "x": 0.24179629688402732,
+          "y": 0.5872718864262789,
+          "sourceText": "👌  轻松取胜：你即将",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "question_target_weight_change1_title",
+          "iosTranslationId": "",
+          "subItems": [
+            {
+              "sourceText": "👍  合理目标：你即将",
+              "translation": "",
+              "translations": {},
+              "androidTranslationId": "question_target_weight_change2_title",
+              "iosTranslationId": ""
+            },
+            {
+              "sourceText": "💪 挑战目标：你即将",
+              "translation": "",
+              "translations": {},
+              "androidTranslationId": "question_target_weight_change3_title",
+              "iosTranslationId": ""
+            }
+          ]
+        },
+        {
+          "number": 4,
+          "x": 0.738029563852879,
+          "y": 0.6784895329798022,
+          "sourceText": "还不错哦，请继续保持",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "question_target_no_change_desc",
+          "iosTranslationId": "",
+          "subItems": [
+            {
+              "sourceText": "适度的减重可以收获很大的气质提升。",
+              "translation": "",
+              "translations": {},
+              "androidTranslationId": "question_target_down_change1_desc",
+              "iosTranslationId": ""
+            },
+            {
+              "sourceText": "科学表明，肥胖带来的相关问题会随着体重减轻10%或更多得到一定改善。",
+              "translation": "",
+              "translations": {},
+              "androidTranslationId": "question_target_down_change2_desc",
+              "iosTranslationId": ""
+            },
+            {
+              "sourceText": "坚持锻炼以获得更好的身材。",
+              "translation": "",
+              "translations": {},
+              "androidTranslationId": "question_target_down_change3_desc",
+              "iosTranslationId": ""
+            },
+            {
+              "sourceText": "在正常范围内的BMI指数会让你更健康",
+              "translation": "",
+              "translations": {},
+              "androidTranslationId": "question_target_up_change1_desc",
+              "iosTranslationId": ""
+            },
+            {
+              "sourceText": "适度提升肌肉率会使你看起来更有气质",
+              "translation": "",
+              "translations": {},
+              "androidTranslationId": "question_target_up_change2_desc",
+              "iosTranslationId": ""
+            },
+            {
+              "sourceText": "随着肌肉量增长你将得到更健壮的体魄",
+              "translation": "",
+              "translations": {},
+              "androidTranslationId": "question_target_up_change3_desc",
+              "iosTranslationId": ""
+            }
+          ]
+        }
+      ],
+      "imageItems": [],
+      "noteItems": []
+    },
+    "questionnaire-tab-23::main": {
+      "pageName": "questionnaire-tab-23",
+      "pageTitle": "17",
+      "variantId": null,
+      "imageRef": "assets/screenshots/问卷tab/17.png?v=offline-info-page-v2-20261113-13",
+      "items": [
+        {
+          "number": 1,
+          "x": 0.7591960913325587,
+          "y": 0.19024178737172998,
+          "sourceText": "你的当前体形",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "question_body_fat_title",
+          "iosTranslationId": "",
+          "subItems": []
+        },
+        {
+          "number": 2,
+          "x": 0.6768823441267592,
+          "y": 0.6396944927222565,
+          "sourceText": "体脂率预计",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "question_body_fat_estimate",
+          "iosTranslationId": "",
+          "subItems": []
+        },
+        {
+          "number": 3,
+          "x": 0.28648076716898724,
+          "y": 0.6741620309515021,
+          "sourceText": "小于15%",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "quesiton_body_fat1_title",
+          "iosTranslationId": "",
+          "subItems": [
+            {
+              "sourceText": "15%~20%",
+              "translation": "",
+              "translations": {},
+              "androidTranslationId": "quesiton_body_fat2_title",
+              "iosTranslationId": ""
+            },
+            {
+              "sourceText": "21%~30%",
+              "translation": "",
+              "translations": {},
+              "androidTranslationId": "quesiton_body_fat3_title",
+              "iosTranslationId": ""
+            },
+            {
+              "sourceText": "31%~40%",
+              "translation": "",
+              "translations": {},
+              "androidTranslationId": "quesiton_body_fat4_title",
+              "iosTranslationId": ""
+            },
+            {
+              "sourceText": "大于40%",
+              "translation": "",
+              "translations": {},
+              "androidTranslationId": "quesiton_body_fat5_title",
+              "iosTranslationId": ""
+            }
+          ]
+        },
+        {
+          "number": 4,
+          "x": 0.9026567424687051,
+          "y": 0.7826219419265198,
+          "sourceText": "你的体脂率过低, 需要加强力量锻炼和营养摄入",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "quesiton_body_fat1_desc",
+          "iosTranslationId": "",
+          "subItems": [
+            {
+              "sourceText": "非常棒，你的体脂率很健康，通过运动继续保持吧",
+              "translation": "",
+              "translations": {},
+              "androidTranslationId": "quesiton_body_fat2_desc",
+              "iosTranslationId": ""
+            },
+            {
+              "sourceText": "体脂率略高，加入运动阵营，找回自信状态吧",
+              "translation": "",
+              "translations": {},
+              "androidTranslationId": "quesiton_body_fat3_desc",
+              "iosTranslationId": ""
+            },
+            {
+              "sourceText": "当前体脂率高，即刻运动，瘦下来，就现在！",
+              "translation": "",
+              "translations": {},
+              "androidTranslationId": "quesiton_body_fat4_desc",
+              "iosTranslationId": ""
+            },
+            {
+              "sourceText": "注意! 当前体脂率过高, 不利于身体健康, 加入我们实现快速减脂塑形",
+              "translation": "",
+              "translations": {},
+              "androidTranslationId": "quesiton_body_fat5_desc",
+              "iosTranslationId": ""
+            }
+          ]
+        }
+      ],
+      "imageItems": [],
+      "noteItems": []
+    },
+    "questionnaire-tab-24::main": {
+      "pageName": "questionnaire-tab-24",
+      "pageTitle": "18",
+      "variantId": null,
+      "imageRef": "assets/screenshots/问卷tab/18.png?v=offline-info-page-v2-20261113-13",
+      "items": [
+        {
+          "number": 1,
+          "x": 0.7662512846966789,
+          "y": 0.19132794699278532,
+          "sourceText": "<![CDATA[你的<font color=\"#FF3F5C\">目标体形</font>]]>",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "question_goal_body_fat_title",
+          "iosTranslationId": "",
+          "subItems": []
+        },
+        {
+          "number": 2,
+          "x": 0.7968250524576254,
+          "y": 0.7493933329998409,
+          "sourceText": "下降%1$s",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "question_goal_body_fat_down_format",
+          "iosTranslationId": "",
+          "subItems": [
+            {
+              "sourceText": "增肌%1$s",
+              "translation": "",
+              "translations": {},
+              "androidTranslationId": "question_goal_body_fat_up_format",
+              "iosTranslationId": ""
+            }
+          ]
+        },
+        {
+          "number": 3,
+          "x": 0.26766628660645386,
+          "y": 0.7295544944402774,
+          "sourceText": "轻松取胜，体脂率",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "question_goal_body_fat_title1",
+          "iosTranslationId": "",
+          "subItems": [
+            {
+              "sourceText": "挑战目标，体脂率",
+              "translation": "",
+              "translations": {},
+              "androidTranslationId": "question_goal_body_fat_title2",
+              "iosTranslationId": ""
+            },
+            {
+              "sourceText": "合理目标，体脂率",
+              "translation": "",
+              "translations": {},
+              "androidTranslationId": "question_goal_body_fat_title3",
+              "iosTranslationId": ""
+            },
+            {
+              "sourceText": "合理目标，",
+              "translation": "",
+              "translations": {},
+              "androidTranslationId": "question_goal_body_fat_title4",
+              "iosTranslationId": ""
+            },
+            {
+              "sourceText": "挑战目标，",
+              "translation": "",
+              "translations": {},
+              "androidTranslationId": "question_goal_body_fat_title5",
+              "iosTranslationId": ""
+            }
+          ]
+        },
+        {
+          "number": 4,
+          "x": 0.4581634549447065,
+          "y": 0.8175307256654669,
+          "sourceText": "question_goal_body_fat_desc1",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "适度减脂带来的变化也会很明显哦",
+          "iosTranslationId": "",
+          "subItems": [
+            {
+              "sourceText": "现在，开始，动起来！",
+              "translation": "",
+              "translations": {},
+              "androidTranslationId": "question_goal_body_fat_desc2",
+              "iosTranslationId": ""
+            },
+            {
+              "sourceText": "科学研究表明，瘦身可削弱肥胖带来的负面影响",
+              "translation": "",
+              "translations": {},
+              "androidTranslationId": "question_goal_body_fat_desc3",
+              "iosTranslationId": ""
+            },
+            {
+              "sourceText": "适度提升肌肉含量，让你的身材更加有型。",
+              "translation": "",
+              "translations": {},
+              "androidTranslationId": "question_goal_body_fat_desc4",
+              "iosTranslationId": ""
+            },
+            {
+              "sourceText": "随着肌肉的增长，你的体型会更加健硕",
+              "translation": "",
+              "translations": {},
+              "androidTranslationId": "question_goal_body_fat_desc5",
+              "iosTranslationId": ""
+            }
+          ]
+        }
+      ],
+      "imageItems": [],
+      "noteItems": []
+    },
+    "questionnaire-tab-25::main": {
+      "pageName": "questionnaire-tab-25",
+      "pageTitle": "19",
+      "variantId": null,
+      "imageRef": "assets/screenshots/问卷tab/19.png?v=offline-info-page-v2-20261113-13",
+      "items": [
+        {
+          "number": 1,
+          "x": 0.7474368041341456,
+          "y": 0.5312854806673797,
+          "sourceText": "<![CDATA[👏 太棒了！<br/>你即将减重<font color=#AC89FF>%1$s%2$s</font>，快行动<br/>起来吧！]]>",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "question_body_fat_ba_lose",
+          "iosTranslationId": "",
+          "subItems": [
+            {
+              "sourceText": "<![CDATA[太棒了！<br/>你即将增肌<font color=#AC89FF>%1$s%2$s</font>，快行动<br/>起来吧！]]>",
+              "translation": "",
+              "translations": {},
+              "androidTranslationId": "question_body_fat_ba_up",
+              "iosTranslationId": ""
+            }
+          ]
+        },
+        {
+          "number": 2,
+          "x": 0.8179912641415321,
+          "y": 0.7393297122665085,
+          "sourceText": "数千万用户选择SPAX，专业教练+定制课程，快速减肥不反弹！\n",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "question_body_fat_promo",
+          "iosTranslationId": "",
+          "subItems": []
+        }
+      ],
+      "imageItems": [],
+      "noteItems": []
+    },
+    "questionnaire-tab-26::main": {
+      "pageName": "questionnaire-tab-26",
+      "pageTitle": "20",
+      "variantId": null,
+      "imageRef": "assets/screenshots/问卷tab/20.png?v=offline-info-page-v2-20261113-13",
+      "items": [
+        {
+          "number": 1,
+          "x": 0.738029563852879,
+          "y": 0.4596011333103972,
+          "sourceText": "第三部分",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "question_part3_title",
+          "iosTranslationId": "",
+          "subItems": []
+        },
+        {
+          "number": 2,
+          "x": 0.7991767835789988,
+          "y": 0.5549766674391441,
+          "sourceText": "关于你",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "question_part3_desc",
+          "iosTranslationId": "",
+          "subItems": []
+        }
+      ],
+      "imageItems": [],
+      "noteItems": []
+    },
+    "questionnaire-tab-27::main": {
+      "pageName": "questionnaire-tab-27",
+      "pageTitle": "21",
+      "variantId": null,
+      "imageRef": "assets/screenshots/问卷tab/21.png?v=offline-info-page-v2-20261113-13",
+      "items": [
+        {
+          "number": 1,
+          "x": 0.8885460399446915,
+          "y": 0.19132794699278532,
+          "sourceText": "通常你的状态是什么样？",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "question_daily_status_title",
+          "iosTranslationId": "",
+          "subItems": []
+        },
+        {
+          "number": 2,
+          "x": 0.778010571895092,
+          "y": 0.3081374685035586,
+          "sourceText": "大部分时间坐着",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "question_daily_status_item1",
+          "iosTranslationId": "",
+          "subItems": []
+        },
+        {
+          "number": 3,
+          "x": 0.6792340752481326,
+          "y": 0.4058888446338902,
+          "sourceText": "通常熬夜",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "question_daily_status_item2",
+          "iosTranslationId": "",
+          "subItems": []
+        },
+        {
+          "number": 4,
+          "x": 0.6204389024391592,
+          "y": 0.49495116255904603,
+          "sourceText": "偶尔失眠",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "question_daily_status_item3",
+          "iosTranslationId": "",
+          "subItems": []
+        },
+        {
+          "number": 5,
+          "x": 0.5592913669172664,
+          "y": 0.600305510194587,
+          "sourceText": "其他",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "question_daily_status_item4",
+          "iosTranslationId": "",
+          "subItems": []
+        }
+      ],
+      "imageItems": [],
+      "noteItems": []
+    },
+    "questionnaire-tab-28::main": {
+      "pageName": "questionnaire-tab-28",
+      "pageTitle": "22",
+      "variantId": null,
+      "imageRef": "assets/screenshots/问卷tab/22.png?v=offline-info-page-v2-20261113-13",
+      "items": [
+        {
+          "number": 1,
+          "x": 0.8908977710660649,
+          "y": 0.1717776571825012,
+          "sourceText": "你日常的饮食情况是？",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "question_daily_eat_title",
+          "iosTranslationId": "",
+          "subItems": []
+        },
+        {
+          "number": 2,
+          "x": 0.5193106746708264,
+          "y": 0.32008485972972234,
+          "sourceText": "常点外卖重油盐",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "question_daily_eat_item1",
+          "iosTranslationId": "",
+          "subItems": []
+        },
+        {
+          "number": 3,
+          "x": 0.5851613566396929,
+          "y": 0.43955877199135973,
+          "sourceText": "三餐不固定",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "question_daily_eat_item2",
+          "iosTranslationId": "",
+          "subItems": []
+        },
+        {
+          "number": 4,
+          "x": 0.641605114123066,
+          "y": 0.5668901503589103,
+          "sourceText": "为减脂而限制饮食",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "question_daily_eat_item3",
+          "iosTranslationId": "",
+          "subItems": []
+        },
+        {
+          "number": 5,
+          "x": 0.7403812949742524,
+          "y": 0.6600424663254056,
+          "sourceText": "饮食规律但未营养搭配",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "question_daily_eat_item4",
+          "iosTranslationId": "",
+          "subItems": []
+        },
+        {
+          "number": 6,
+          "x": 0.6016241060808529,
+          "y": 0.7936359432131395,
+          "sourceText": "注重膳食搭配",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "question_daily_eat_item5",
+          "iosTranslationId": "",
+          "subItems": []
+        }
+      ],
+      "imageItems": [],
+      "noteItems": []
+    },
+    "questionnaire-tab-29::main": {
+      "pageName": "questionnaire-tab-29",
+      "pageTitle": "23",
+      "variantId": null,
+      "imageRef": "assets/screenshots/问卷tab/23.png?v=offline-info-page-v2-20261113-13",
+      "items": [
+        {
+          "number": 1,
+          "x": 0.8814905307847983,
+          "y": 0.15114128067225077,
+          "sourceText": "三分练七分吃 合理饮食对\\n减脂很重要！",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "question_right_eat_title",
+          "iosTranslationId": "",
+          "subItems": []
+        },
+        {
+          "number": 2,
+          "x": 0.919119491909865,
+          "y": 0.23456935065374485,
+          "sourceText": "我们将为你的训练计划搭配每日食谱",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "question_right_eat_desc",
+          "iosTranslationId": "",
+          "subItems": []
+        },
+        {
+          "number": 3,
+          "x": 0.8767867527462785,
+          "y": 0.6937123207617862,
+          "sourceText": "<![CDATA[👍 为你提供【SPAX独有的<font color=\"#FF3F5C\">轻悦食谱</font>】]]>",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "question_right_eat_card_title",
+          "iosTranslationId": "",
+          "subItems": []
+        },
+        {
+          "number": 4,
+          "x": 0.7239185455330924,
+          "y": 0.7806024652870094,
+          "sourceText": "根据你的身体数据，量身定制，更贴合你每个阶段的饮食特点，快速减肥不反弹。",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "question_right_eat_card_desc",
+          "iosTranslationId": "",
+          "subItems": []
+        }
+      ],
+      "imageItems": [
+        {
+          "number": 1,
+          "x": 0.6792340752481326,
+          "y": 0.45444211210392366,
+          "androidResourceId": "lottie_chart/right_eat.json",
+          "iosResourceId": ""
+        }
+      ],
+      "noteItems": []
+    },
+    "questionnaire-tab-30::main": {
+      "pageName": "questionnaire-tab-30",
+      "pageTitle": "24",
+      "variantId": null,
+      "imageRef": "assets/screenshots/问卷tab/24.png?v=offline-info-page-v2-20261113-13",
+      "items": [
+        {
+          "number": 1,
+          "x": 0.7897695432977321,
+          "y": 0.12941874454094499,
+          "sourceText": "<![CDATA[这是<font color=\"#FF3F5C\">崭新的开始！</font>]]>",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "question_body_summary_title",
+          "iosTranslationId": "",
+          "subItems": []
+        },
+        {
+          "number": 2,
+          "x": 0.1877042705220278,
+          "y": 0.27446754114608907,
+          "sourceText": "年龄",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "question_body_summary_age",
+          "iosTranslationId": "",
+          "subItems": []
+        },
+        {
+          "number": 3,
+          "x": 0.5216624057921998,
+          "y": 0.2777259470881661,
+          "sourceText": "身高",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "question_body_summary_height",
+          "iosTranslationId": "",
+          "subItems": []
+        },
+        {
+          "number": 4,
+          "x": 0.8532684941452253,
+          "y": 0.27663978746711076,
+          "sourceText": "体重",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "question_body_summary_weight",
+          "iosTranslationId": "",
+          "subItems": []
+        },
+        {
+          "number": 5,
+          "x": 0.33351696857532054,
+          "y": 0.4775731919908726,
+          "sourceText": "日常状态",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "question_body_summary_daily_status",
+          "iosTranslationId": "",
+          "subItems": []
+        },
+        {
+          "number": 6,
+          "x": 0.32881350633257367,
+          "y": 0.5503436260478214,
+          "sourceText": "饮食习惯",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "question_body_summary_daily_eat",
+          "iosTranslationId": "",
+          "subItems": []
+        },
+        {
+          "number": 7,
+          "x": 0.3029435166101471,
+          "y": 0.6176834807627605,
+          "sourceText": "体脂率",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "question_body_summary_body_fat",
+          "iosTranslationId": "",
+          "subItems": []
+        },
+        {
+          "number": 8,
+          "x": 0.8603240033051186,
+          "y": 0.7653966681187686,
+          "sourceText": "<![CDATA[只需稍稍努力，<font color=#FF3F5C>燃脂+全身塑形<br/>一起练</font>，轻松实现身材蜕变！]]>",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "question_body_summary_tips",
+          "iosTranslationId": "",
+          "subItems": []
+        }
+      ],
+      "imageItems": [],
+      "noteItems": []
+    },
+    "questionnaire-tab-31::main": {
+      "pageName": "questionnaire-tab-31",
+      "pageTitle": "26",
+      "variantId": null,
+      "imageRef": "assets/screenshots/问卷tab/26.png?v=offline-info-page-v2-20261113-13",
+      "items": [
+        {
+          "number": 1,
+          "x": 0.73046875,
+          "y": 0.22548491379310345,
+          "sourceText": "你对专业有氧+无氧运动了解吗？",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "",
+          "iosTranslationId": "question_equipment_learn_title_general",
+          "subItems": [
+            {
+              "sourceText": "你对专业高效使用%@了解吗？",
+              "translation": "",
+              "translations": {},
+              "androidTranslationId": "",
+              "iosTranslationId": "question_equipment_learn_title_device"
+            },
+            {
+              "sourceText": "%@等设备",
+              "translation": "",
+              "translations": {},
+              "androidTranslationId": "",
+              "iosTranslationId": "question_equipment_learn_multiple"
+            }
+          ]
+        },
+        {
+          "number": 2,
+          "x": 0.77665625,
+          "y": 0.32265528786945813,
+          "sourceText": "我是健身小白，从未了解过。",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "",
+          "iosTranslationId": "question_equipment_learn_general_0",
+          "subItems": [
+            {
+              "sourceText": "我是健身小白，从未接触过。",
+              "translation": "",
+              "translations": {},
+              "androidTranslationId": "",
+              "iosTranslationId": "question_equipment_learn_device_0"
+            }
+          ]
+        },
+        {
+          "number": 3,
+          "x": 0.7030520833333334,
+          "y": 0.4286099137931034,
+          "sourceText": "只是简单知道一些。",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "",
+          "iosTranslationId": "question_equipment_learn_general_1",
+          "subItems": [
+            {
+              "sourceText": "只在健身房粗略使用过。",
+              "translation": "",
+              "translations": {},
+              "androidTranslationId": "",
+              "iosTranslationId": "question_equipment_learn_device_1"
+            }
+          ]
+        },
+        {
+          "number": 4,
+          "x": 0.6920208333333333,
+          "y": 0.5679264162561576,
+          "sourceText": "经常结合有氧+无氧进行运动训练",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "",
+          "iosTranslationId": "question_equipment_learn_general_2",
+          "subItems": [
+            {
+              "sourceText": "经常使用%@，但未经过专业指导。",
+              "translation": "",
+              "translations": {},
+              "androidTranslationId": "",
+              "iosTranslationId": "question_equipment_learn_device_2"
+            }
+          ]
+        }
+      ],
+      "imageItems": [],
+      "noteItems": []
+    },
+    "questionnaire-tab-32::main": {
+      "pageName": "questionnaire-tab-32",
+      "pageTitle": "27",
+      "variantId": null,
+      "imageRef": "assets/screenshots/问卷tab/27.png?v=offline-info-page-v2-20261113-13",
+      "items": [
+        {
+          "number": 1,
+          "x": 0.5493958333333333,
+          "y": 0.16411060652709358,
+          "sourceText": "研究表明：用%@训练",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "",
+          "iosTranslationId": "question_big_change_title_single",
+          "subItems": [
+            {
+              "sourceText": "研究表明：用%@等设备训练",
+              "translation": "",
+              "translations": {},
+              "androidTranslationId": "",
+              "iosTranslationId": "question_big_change_title_multiple"
+            },
+            {
+              "sourceText": "研究表明：有氧+无氧结合训练",
+              "translation": "",
+              "translations": {},
+              "androidTranslationId": "",
+              "iosTranslationId": "question_big_change_title_general"
+            }
+          ]
+        },
+        {
+          "number": 2,
+          "x": 0.5959375,
+          "y": 0.24097040486453203,
+          "sourceText": "燃脂更快，塑形效果更佳！",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "",
+          "iosTranslationId": "question_big_change_subtitle",
+          "subItems": []
+        },
+        {
+          "number": 3,
+          "x": 0.5034166666666666,
+          "y": 0.5526477832512315,
+          "sourceText": "%d天",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "",
+          "iosTranslationId": "question_big_change_days",
+          "subItems": []
+        },
+        {
+          "number": 4,
+          "x": 0.5689895833333334,
+          "y": 0.6225032712438424,
+          "sourceText": "大改变",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "",
+          "iosTranslationId": "question_big_change_change",
+          "subItems": []
+        },
+        {
+          "number": 5,
+          "x": 0.6421145833333334,
+          "y": 0.3805755464901478,
+          "sourceText": "零基础\\n友好",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "",
+          "iosTranslationId": "question_big_change_beginner",
+          "subItems": [
+            {
+              "sourceText": "简单易上手",
+              "translation": "",
+              "translations": {},
+              "androidTranslationId": "",
+              "iosTranslationId": "question_big_change_easy"
+            },
+            {
+              "sourceText": "教练全程陪练",
+              "translation": "",
+              "translations": {},
+              "androidTranslationId": "",
+              "iosTranslationId": "question_big_change_coach"
+            },
+            {
+              "sourceText": "身体更健康",
+              "translation": "",
+              "translations": {},
+              "androidTranslationId": "",
+              "iosTranslationId": "question_big_change_health"
+            },
+            {
+              "sourceText": "高效跑步呼吸",
+              "translation": "",
+              "translations": {},
+              "androidTranslationId": "",
+              "iosTranslationId": "question_big_change_running_breath"
+            },
+            {
+              "sourceText": "专业跑步\\n动作",
+              "translation": "",
+              "translations": {},
+              "androidTranslationId": "",
+              "iosTranslationId": "question_big_change_running_form"
+            },
+            {
+              "sourceText": "快速全身\\n燃脂",
+              "translation": "",
+              "translations": {},
+              "androidTranslationId": "",
+              "iosTranslationId": "question_big_change_fast_full_body"
+            },
+            {
+              "sourceText": "高效骑行呼吸",
+              "translation": "",
+              "translations": {},
+              "androidTranslationId": "",
+              "iosTranslationId": "question_big_change_cycling_breath"
+            },
+            {
+              "sourceText": "专业骑行\\n动作",
+              "translation": "",
+              "translations": {},
+              "androidTranslationId": "",
+              "iosTranslationId": "question_big_change_cycling_form"
+            },
+            {
+              "sourceText": "快速腹部\\n燃脂",
+              "translation": "",
+              "translations": {},
+              "androidTranslationId": "",
+              "iosTranslationId": "question_big_change_abdominal"
+            },
+            {
+              "sourceText": "高效走步呼吸",
+              "translation": "",
+              "translations": {},
+              "androidTranslationId": "",
+              "iosTranslationId": "question_big_change_walking_breath"
+            },
+            {
+              "sourceText": "专业\\n动作",
+              "translation": "",
+              "translations": {},
+              "androidTranslationId": "",
+              "iosTranslationId": "question_big_change_form"
+            },
+            {
+              "sourceText": "全身\\n燃脂",
+              "translation": "",
+              "translations": {},
+              "androidTranslationId": "",
+              "iosTranslationId": "question_big_change_full_body"
+            },
+            {
+              "sourceText": "高效呼吸",
+              "translation": "",
+              "translations": {},
+              "androidTranslationId": "",
+              "iosTranslationId": "question_big_change_breath"
+            },
+            {
+              "sourceText": "专业滑行\\n动作",
+              "translation": "",
+              "translations": {},
+              "androidTranslationId": "",
+              "iosTranslationId": "question_big_change_rowing_form"
+            },
+            {
+              "sourceText": "专业\\n高效",
+              "translation": "",
+              "translations": {},
+              "androidTranslationId": "",
+              "iosTranslationId": "question_big_change_efficient"
+            },
+            {
+              "sourceText": "全身综合\\n训练",
+              "translation": "",
+              "translations": {},
+              "androidTranslationId": "",
+              "iosTranslationId": "question_big_change_total_training"
+            },
+            {
+              "sourceText": "注意呼吸练",
+              "translation": "",
+              "translations": {},
+              "androidTranslationId": "",
+              "iosTranslationId": "question_big_change_mind_breath"
+            },
+            {
+              "sourceText": "状态更好",
+              "translation": "",
+              "translations": {},
+              "androidTranslationId": "",
+              "iosTranslationId": "question_big_change_feel_better"
+            }
+          ]
+        }
+      ],
+      "imageItems": [],
+      "noteItems": []
+    },
+    "questionnaire-tab-33::main": {
+      "pageName": "questionnaire-tab-33",
+      "pageTitle": "28",
+      "variantId": null,
+      "imageRef": "assets/screenshots/问卷tab/28.png?v=offline-info-page-v2-20261113-13",
+      "items": [
+        {
+          "number": 1,
+          "x": 0.7720520833333333,
+          "y": 0.14926974291871922,
+          "sourceText": "你%@地方了",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "",
+          "iosTranslationId": "question_aerobic_title",
+          "subItems": [
+            {
+              "sourceText": "来对",
+              "translation": "",
+              "translations": {},
+              "androidTranslationId": "",
+              "iosTranslationId": "question_aerobic_title_highlight"
+            }
+          ]
+        },
+        {
+          "number": 2,
+          "x": 0.7674791666666667,
+          "y": 0.24442926416256158,
+          "sourceText": "无论新手还是进阶，我们都会为你推荐适合你的定制计划。",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "",
+          "iosTranslationId": "question_aerobic_subtitle",
+          "subItems": []
+        },
+        {
+          "number": 3,
+          "x": 0.26428125,
+          "y": 0.5087265240147784,
+          "sourceText": "有氧运动",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "",
+          "iosTranslationId": "question_aerobic_cardio",
+          "subItems": [
+            {
+              "sourceText": "简单入门",
+              "translation": "",
+              "translations": {},
+              "androidTranslationId": "",
+              "iosTranslationId": "question_aerobic_easy"
+            },
+            {
+              "sourceText": "提升耐力",
+              "translation": "",
+              "translations": {},
+              "androidTranslationId": "",
+              "iosTranslationId": "question_aerobic_endurance"
+            },
+            {
+              "sourceText": "专业指导",
+              "translation": "",
+              "translations": {},
+              "androidTranslationId": "",
+              "iosTranslationId": "question_aerobic_guidance"
+            },
+            {
+              "sourceText": "动态加强",
+              "translation": "",
+              "translations": {},
+              "androidTranslationId": "",
+              "iosTranslationId": "question_aerobic_progressive"
+            },
+            {
+              "sourceText": "改善健康",
+              "translation": "",
+              "translations": {},
+              "androidTranslationId": "",
+              "iosTranslationId": "question_aerobic_health"
+            },
+            {
+              "sourceText": "快速燃脂",
+              "translation": "",
+              "translations": {},
+              "androidTranslationId": "",
+              "iosTranslationId": "question_aerobic_fat_burn"
+            }
+          ]
+        },
+        {
+          "number": 4,
+          "x": 0.7298854166666666,
+          "y": 0.5035502616995073,
+          "sourceText": "无氧运动",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "",
+          "iosTranslationId": "question_aerobic_strength",
+          "subItems": [
+            {
+              "sourceText": "力量核心",
+              "translation": "",
+              "translations": {},
+              "androidTranslationId": "",
+              "iosTranslationId": "question_aerobic_core"
+            },
+            {
+              "sourceText": "塑造线条",
+              "translation": "",
+              "translations": {},
+              "androidTranslationId": "",
+              "iosTranslationId": "question_aerobic_tone"
+            },
+            {
+              "sourceText": "调节呼吸",
+              "translation": "",
+              "translations": {},
+              "androidTranslationId": "",
+              "iosTranslationId": "question_aerobic_breathing"
+            },
+            {
+              "sourceText": "增强体质",
+              "translation": "",
+              "translations": {},
+              "androidTranslationId": "",
+              "iosTranslationId": "question_aerobic_fitness"
+            },
+            {
+              "sourceText": "提高代谢",
+              "translation": "",
+              "translations": {},
+              "androidTranslationId": "",
+              "iosTranslationId": "question_aerobic_metabolism"
+            },
+            {
+              "sourceText": "塑造体态",
+              "translation": "",
+              "translations": {},
+              "androidTranslationId": "",
+              "iosTranslationId": "question_aerobic_posture"
+            }
+          ]
+        }
+      ],
+      "imageItems": [],
+      "noteItems": []
+    },
+    "questionnaire-tab-34::main": {
+      "pageName": "questionnaire-tab-34",
+      "pageTitle": "29",
+      "variantId": null,
+      "imageRef": "assets/screenshots/问卷tab/29.png?v=offline-info-page-v2-20261113-13",
+      "items": [
+        {
+          "number": 1,
+          "x": 0.8580520833333334,
+          "y": 0.1750692733990148,
+          "sourceText": "你是否有过受伤经历？",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "",
+          "iosTranslationId": "question_injuries_title",
+          "subItems": []
+        },
+        {
+          "number": 2,
+          "x": 0.5763645833333333,
+          "y": 0.2341104141009852,
+          "sourceText": "我们将为你过滤不适合的练习内容",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "",
+          "iosTranslationId": "question_injuries_subtitle",
+          "subItems": []
+        },
+        {
+          "number": 3,
+          "x": 0.40552083333333333,
+          "y": 0.3033453278940887,
+          "sourceText": "没有",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "",
+          "iosTranslationId": "question_injurie_popup_part_none",
+          "subItems": [
+            {
+              "sourceText": "脚踝",
+              "translation": "",
+              "translations": {},
+              "androidTranslationId": "",
+              "iosTranslationId": "question_injurie_popup_part_ankle"
+            },
+            {
+              "sourceText": "背部",
+              "translation": "",
+              "translations": {},
+              "androidTranslationId": "",
+              "iosTranslationId": "question_injurie_popup_part_back"
+            },
+            {
+              "sourceText": "膝盖",
+              "translation": "",
+              "translations": {},
+              "androidTranslationId": "",
+              "iosTranslationId": "question_injurie_popup_part_knee"
+            },
+            {
+              "sourceText": "手腕",
+              "translation": "",
+              "translations": {},
+              "androidTranslationId": "",
+              "iosTranslationId": "question_injurie_popup_part_wrist"
+            },
+            {
+              "sourceText": "腿部",
+              "translation": "",
+              "translations": {},
+              "androidTranslationId": "",
+              "iosTranslationId": "question_injurie_popup_part_leg"
+            },
+            {
+              "sourceText": "髋部",
+              "translation": "",
+              "translations": {},
+              "androidTranslationId": "",
+              "iosTranslationId": "question_injurie_popup_part_hip"
+            }
+          ]
+        }
+      ],
+      "imageItems": [],
+      "noteItems": []
+    },
+    "questionnaire-tab-35::main": {
+      "pageName": "questionnaire-tab-35",
+      "pageTitle": "30",
+      "variantId": null,
+      "imageRef": "assets/screenshots/问卷tab/30.png?v=offline-info-page-v2-20261113-13",
+      "items": [
+        {
+          "number": 1,
+          "x": 0.73825,
+          "y": 0.21357373768472906,
+          "sourceText": "你想练习哪个阶段的课程？",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "",
+          "iosTranslationId": "question_course_level_title",
+          "subItems": []
+        },
+        {
+          "number": 2,
+          "x": 0.5322395833333333,
+          "y": 0.2968942426108374,
+          "sourceText": "零基础课程",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "",
+          "iosTranslationId": "question_course_level_beginner",
+          "subItems": [
+            {
+              "sourceText": "初级入门课",
+              "translation": "",
+              "translations": {},
+              "androidTranslationId": "",
+              "iosTranslationId": "question_course_level_intro"
+            },
+            {
+              "sourceText": "中高级进阶课",
+              "translation": "",
+              "translations": {},
+              "androidTranslationId": "",
+              "iosTranslationId": "question_course_level_advanced"
+            }
+          ]
+        },
+        {
+          "number": 3,
+          "x": 0.5462916666666666,
+          "y": 0.34318234298029554,
+          "sourceText": "我没有练习经验",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "",
+          "iosTranslationId": "question_course_level_beginner_desc",
+          "subItems": [
+            {
+              "sourceText": "有一些了解，上过几节入门课程",
+              "translation": "",
+              "translations": {},
+              "androidTranslationId": "",
+              "iosTranslationId": "question_course_level_intro_desc"
+            },
+            {
+              "sourceText": "我有稳定的运动习惯，会定期练习",
+              "translation": "",
+              "translations": {},
+              "androidTranslationId": "",
+              "iosTranslationId": "question_course_level_advanced_desc"
+            }
+          ]
+        }
+      ],
+      "imageItems": [],
+      "noteItems": []
+    },
+    "questionnaire-tab-36::main": {
+      "pageName": "questionnaire-tab-36",
+      "pageTitle": "31",
+      "variantId": null,
+      "imageRef": "assets/screenshots/问卷tab/31.png?v=offline-info-page-v2-20261113-13",
+      "items": [
+        {
+          "number": 1,
+          "x": 0.62071875,
+          "y": 0.23023302801724138,
+          "sourceText": "达成目标后，你会如何奖励自己？",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "",
+          "iosTranslationId": "question_goal_reward_title",
+          "subItems": []
+        },
+        {
+          "number": 2,
+          "x": 0.6121145833333334,
+          "y": 0.31589151016009853,
+          "sourceText": "买件新衣服/装备",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "",
+          "iosTranslationId": "question_goal_reward_clothes",
+          "subItems": []
+        },
+        {
+          "number": 3,
+          "x": 0.5285416666666667,
+          "y": 0.41312923337438423,
+          "sourceText": "拍美照发朋友圈",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "",
+          "iosTranslationId": "question_goal_reward_photos",
+          "subItems": []
+        },
+        {
+          "number": 4,
+          "x": 0.50090625,
+          "y": 0.5304706742610837,
+          "sourceText": "和朋友一起聚会",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "",
+          "iosTranslationId": "question_goal_reward_friends",
+          "subItems": []
+        },
+        {
+          "number": 5,
+          "x": 0.36794791666666665,
+          "y": 0.7034280711206896,
+          "sourceText": "其他",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "",
+          "iosTranslationId": "question_goal_reward_other",
+          "subItems": []
+        }
+      ],
+      "imageItems": [],
+      "noteItems": []
+    },
+    "questionnaire-tab-37::main": {
+      "pageName": "questionnaire-tab-37",
+      "pageTitle": "32",
+      "variantId": null,
+      "imageRef": "assets/screenshots/问卷tab/32.png?v=offline-info-page-v2-20261113-13",
+      "items": [
+        {
+          "number": 1,
+          "x": 0.35778125,
+          "y": 0.5693840440270936,
+          "sourceText": "很棒！期待你成功！",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "",
+          "iosTranslationId": "question_goal_reward_result_title",
+          "subItems": []
+        }
+      ],
+      "imageItems": [],
+      "noteItems": []
+    },
+    "questionnaire-tab-38::main": {
+      "pageName": "questionnaire-tab-38",
+      "pageTitle": "33",
+      "variantId": null,
+      "imageRef": "assets/screenshots/问卷tab/33.png?v=offline-info-page-v2-20261113-13",
+      "items": [
+        {
+          "number": 1,
+          "x": 0.6594791666666666,
+          "y": 0.456362569273399,
+          "sourceText": "第四部分",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "",
+          "iosTranslationId": "question_part4_title",
+          "subItems": []
+        },
+        {
+          "number": 2,
+          "x": 0.8075833333333333,
+          "y": 0.5611866918103449,
+          "sourceText": "运动情况",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "",
+          "iosTranslationId": "question_part4_desc",
+          "subItems": []
+        }
+      ],
+      "imageItems": [],
+      "noteItems": []
+    },
+    "questionnaire-tab-39::main": {
+      "pageName": "questionnaire-tab-39",
+      "pageTitle": "34",
+      "variantId": null,
+      "imageRef": "assets/screenshots/问卷tab/34.png?v=offline-info-page-v2-20261113-13",
+      "items": [
+        {
+          "number": 1,
+          "x": 0.75509375,
+          "y": 0.18435864378078817,
+          "sourceText": "你的运动频次",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "",
+          "iosTranslationId": "question_activity_frequency_title",
+          "subItems": []
+        },
+        {
+          "number": 2,
+          "x": 0.53109375,
+          "y": 0.29817868688423643,
+          "sourceText": "不怎么运动",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "",
+          "iosTranslationId": "question_activity_frequency_0",
+          "subItems": [
+            {
+              "sourceText": "轻度运动",
+              "translation": "",
+              "translations": {},
+              "androidTranslationId": "",
+              "iosTranslationId": "question_activity_frequency_1"
+            },
+            {
+              "sourceText": "适度运动",
+              "translation": "",
+              "translations": {},
+              "androidTranslationId": "",
+              "iosTranslationId": "question_activity_frequency_2"
+            },
+            {
+              "sourceText": "高水平运动",
+              "translation": "",
+              "translations": {},
+              "androidTranslationId": "",
+              "iosTranslationId": "question_activity_frequency_3"
+            }
+          ]
+        },
+        {
+          "number": 3,
+          "x": 0.5934270833333334,
+          "y": 0.4515519165640394,
+          "sourceText": "我没有练习经验",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "",
+          "iosTranslationId": "question_activity_frequency_0_description",
+          "subItems": [
+            {
+              "sourceText": "每周运动量在1~2天",
+              "translation": "",
+              "translations": {},
+              "androidTranslationId": "",
+              "iosTranslationId": "question_activity_frequency_1_description"
+            },
+            {
+              "sourceText": "每周运动量在3~4天",
+              "translation": "",
+              "translations": {},
+              "androidTranslationId": "",
+              "iosTranslationId": "question_activity_frequency_2_description"
+            },
+            {
+              "sourceText": "每周运动量超过4天",
+              "translation": "",
+              "translations": {},
+              "androidTranslationId": "",
+              "iosTranslationId": "question_activity_frequency_3_description"
+            }
+          ]
+        }
+      ],
+      "imageItems": [],
+      "noteItems": []
+    },
+    "questionnaire-tab-40::main": {
+      "pageName": "questionnaire-tab-40",
+      "pageTitle": "35",
+      "variantId": null,
+      "imageRef": "assets/screenshots/问卷tab/35.png?v=offline-info-page-v2-20261113-13",
+      "items": [
+        {
+          "number": 1,
+          "x": 0.6913854166666666,
+          "y": 0.2233682266009852,
+          "sourceText": "你运动时如何控制呼吸的？",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "",
+          "iosTranslationId": "question_breathing_title",
+          "subItems": []
+        },
+        {
+          "number": 2,
+          "x": 0.7091354166666667,
+          "y": 0.33149726754926107,
+          "sourceText": "没注意过",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "",
+          "iosTranslationId": "question_breathing_1",
+          "subItems": []
+        },
+        {
+          "number": 3,
+          "x": 0.76371875,
+          "y": 0.39381446274630544,
+          "sourceText": "有意识地调节呼吸",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "",
+          "iosTranslationId": "question_breathing_2",
+          "subItems": []
+        },
+        {
+          "number": 4,
+          "x": 0.7795104166666667,
+          "y": 0.5018184267241379,
+          "sourceText": "根据运动类型调节呼吸",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "",
+          "iosTranslationId": "question_breathing_3",
+          "subItems": []
+        }
+      ],
+      "imageItems": [],
+      "noteItems": []
+    },
+    "questionnaire-tab-41::main": {
+      "pageName": "questionnaire-tab-41",
+      "pageTitle": "36",
+      "variantId": null,
+      "imageRef": "assets/screenshots/问卷tab/36.png?v=offline-info-page-v2-20261113-13",
+      "items": [
+        {
+          "number": 1,
+          "x": 0.8219895833333334,
+          "y": 0.19192098983990147,
+          "sourceText": "正确的呼吸配合%1$@练习，%2$@",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "",
+          "iosTranslationId": "question_breathe_result_title_single",
+          "subItems": [
+            {
+              "sourceText": "正确的呼吸配合%1$@等设备练习，%2$@",
+              "translation": "",
+              "translations": {},
+              "androidTranslationId": "",
+              "iosTranslationId": "question_breathe_result_title_multiple"
+            },
+            {
+              "sourceText": "正确的呼吸方式配合动作练习，%@",
+              "translation": "",
+              "translations": {},
+              "androidTranslationId": "",
+              "iosTranslationId": "question_breathe_result_title_general"
+            },
+            {
+              "sourceText": "事半功倍！",
+              "translation": "",
+              "translations": {},
+              "androidTranslationId": "",
+              "iosTranslationId": "question_breathe_result_title_highlight"
+            }
+          ]
+        },
+        {
+          "number": 2,
+          "x": 0.8088541666666667,
+          "y": 0.7713592980295566,
+          "sourceText": "🎓 专家表明，%1$@结合无氧运动的%2$@，配合专业的呼吸练习，减脂效果立竿见影！",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "",
+          "iosTranslationId": "question_breathe_result_description_single",
+          "subItems": [
+            {
+              "sourceText": "🎓 专家表明，%1$@等设备结合无氧运动的%2$@，配合专业的呼吸练习，减脂效果立竿见影！",
+              "translation": "",
+              "translations": {},
+              "androidTranslationId": "",
+              "iosTranslationId": "question_breathe_result_description_multiple"
+            },
+            {
+              "sourceText": "🎓 专家表明，无氧和有氧结合的运动，%@，配合呼吸进行练习，减脂效果立竿见影！",
+              "translation": "",
+              "translations": {},
+              "androidTranslationId": "",
+              "iosTranslationId": "question_breathe_result_description_general"
+            },
+            {
+              "sourceText": "减脂塑形效果比其他运动更有效",
+              "translation": "",
+              "translations": {},
+              "androidTranslationId": "",
+              "iosTranslationId": "question_breathe_result_description_highlight"
+            },
+            {
+              "sourceText": "减脂塑形效果比其他方式更有效",
+              "translation": "",
+              "translations": {},
+              "androidTranslationId": "",
+              "iosTranslationId": "question_breathe_result_description_general_highlight"
+            }
+          ]
+        },
+        {
+          "number": 3,
+          "x": 0.7680833333333333,
+          "y": 0.3718778863916256,
+          "sourceText": "效果缓慢",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "",
+          "iosTranslationId": "question_breathe_result_slow",
+          "subItems": []
+        },
+        {
+          "number": 4,
+          "x": 0.32123958333333336,
+          "y": 0.33558632235221675,
+          "sourceText": "当前体重",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "",
+          "iosTranslationId": "question_breathe_result_weight",
+          "subItems": []
+        },
+        {
+          "number": 5,
+          "x": 0.14065625,
+          "y": 0.6273331665640394,
+          "sourceText": "一周",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "",
+          "iosTranslationId": "question_nutrition_week_one",
+          "subItems": []
+        },
+        {
+          "number": 6,
+          "x": 0.33286458333333335,
+          "y": 0.619996921182266,
+          "sourceText": "两周",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "",
+          "iosTranslationId": "question_nutrition_week_two",
+          "subItems": []
+        },
+        {
+          "number": 7,
+          "x": 0.88878125,
+          "y": 0.5143549876847291,
+          "sourceText": "减脂12%",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "",
+          "iosTranslationId": "question_nutrition_fat_loss",
+          "subItems": []
+        },
+        {
+          "number": 8,
+          "x": 0.3859375,
+          "y": 0.2767616610221675,
+          "sourceText": "呼吸+练习双管齐下",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "",
+          "iosTranslationId": "question_breathe_result_combined",
+          "subItems": []
+        },
+        {
+          "number": 9,
+          "x": 0.7796041666666667,
+          "y": 0.283082858682266,
+          "sourceText": "不注意呼吸",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "",
+          "iosTranslationId": "question_breathe_result_unfocused",
+          "subItems": []
+        },
+        {
+          "number": 10,
+          "x": 0.7650208333333334,
+          "y": 0.6229939578201971,
+          "sourceText": "六周",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "",
+          "iosTranslationId": "question_nutrition_week_six",
+          "subItems": [
+            {
+              "sourceText": "八周",
+              "translation": "",
+              "translations": {},
+              "androidTranslationId": "",
+              "iosTranslationId": "question_nutrition_week_eight"
+            }
+          ]
+        }
+      ],
+      "imageItems": [],
+      "noteItems": []
+    },
+    "questionnaire-tab-42::main": {
+      "pageName": "questionnaire-tab-42",
+      "pageTitle": "37",
+      "variantId": null,
+      "imageRef": "assets/screenshots/问卷tab/37.png?v=offline-info-page-v2-20261113-13",
+      "items": [
+        {
+          "number": 1,
+          "x": 0.86309375,
+          "y": 0.18590767395320196,
+          "sourceText": "你平时可以跑多少公里？",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "",
+          "iosTranslationId": "question_running_distance_title",
+          "subItems": []
+        },
+        {
+          "number": 2,
+          "x": 0.8524270833333333,
+          "y": 0.24016702586206898,
+          "sourceText": "这能帮助我们评估你的耐力水平",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "",
+          "iosTranslationId": "question_endurance_description",
+          "subItems": []
+        },
+        {
+          "number": 3,
+          "x": 0.46121875,
+          "y": 0.6435065809729064,
+          "sourceText": "1–5公里",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "",
+          "iosTranslationId": "question_running_distance_1",
+          "subItems": []
+        },
+        {
+          "number": 4,
+          "x": 0.47120833333333334,
+          "y": 0.7450354064039408,
+          "sourceText": "5–10公里",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "",
+          "iosTranslationId": "question_running_distance_2",
+          "subItems": []
+        },
+        {
+          "number": 5,
+          "x": 0.5362083333333333,
+          "y": 0.8094019396551724,
+          "sourceText": "10公里以上",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "",
+          "iosTranslationId": "question_running_distance_3",
+          "subItems": []
+        }
+      ],
+      "imageItems": [],
+      "noteItems": []
+    },
+    "questionnaire-tab-43::main": {
+      "pageName": "questionnaire-tab-43",
+      "pageTitle": "38",
+      "variantId": null,
+      "imageRef": "assets/screenshots/问卷tab/38.png?v=offline-info-page-v2-20261113-13",
+      "items": [
+        {
+          "number": 1,
+          "x": 0.7813703628623556,
+          "y": 0.20190984412301644,
+          "sourceText": "你平时可以做多少个仰卧起坐？",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "",
+          "iosTranslationId": "question_situps_title",
+          "subItems": []
+        },
+        {
+          "number": 2,
+          "x": 0.8569430366916684,
+          "y": 0.2706548705706127,
+          "sourceText": "这能帮助我们评估你的耐力水平",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "",
+          "iosTranslationId": "question_endurance_description",
+          "subItems": []
+        },
+        {
+          "number": 3,
+          "x": 0.43369146563957023,
+          "y": 0.6637925385011468,
+          "sourceText": "20个以内",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "",
+          "iosTranslationId": "question_situps_1",
+          "subItems": []
+        },
+        {
+          "number": 4,
+          "x": 0.4504662477194405,
+          "y": 0.7340073959649862,
+          "sourceText": "21–40个",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "",
+          "iosTranslationId": "question_situps_2",
+          "subItems": []
+        },
+        {
+          "number": 5,
+          "x": 0.4576829515507805,
+          "y": 0.8108973458783879,
+          "sourceText": "大于40个",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "",
+          "iosTranslationId": "question_situps_3",
+          "subItems": []
+        }
+      ],
+      "imageItems": [],
+      "noteItems": []
+    },
+    "questionnaire-tab-44::main": {
+      "pageName": "questionnaire-tab-44",
+      "pageTitle": "39",
+      "variantId": null,
+      "imageRef": "assets/screenshots/问卷tab/39.png?v=offline-info-page-v2-20261113-13",
+      "items": [
+        {
+          "number": 1,
+          "x": 0.6663229166666667,
+          "y": 0.23584224907635468,
+          "sourceText": "SPAX已经帮助 %@ 个像你一样的人实现了他们的目标",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "",
+          "iosTranslationId": "question_user_reviews_title",
+          "subItems": [
+            {
+              "sourceText": "6,394,234",
+              "translation": "",
+              "translations": {},
+              "androidTranslationId": "",
+              "iosTranslationId": "question_user_reviews_title_highlight"
+            }
+          ]
+        },
+        {
+          "number": 2,
+          "x": 0.5930416666666667,
+          "y": 0.5174241841133005,
+          "sourceText": "减重 %@",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "",
+          "iosTranslationId": "question_user_reviews_weight_loss",
+          "subItems": []
+        },
+        {
+          "number": 3,
+          "x": 0.23513541666666668,
+          "y": 0.5867216363916257,
+          "sourceText": "小怪兽",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "",
+          "iosTranslationId": "question_user_reviews_name_01",
+          "subItems": [
+            {
+              "sourceText": "弯道王子",
+              "translation": "",
+              "translations": {},
+              "androidTranslationId": "",
+              "iosTranslationId": "question_user_reviews_name_02"
+            },
+            {
+              "sourceText": "奶油笨笨",
+              "translation": "",
+              "translations": {},
+              "androidTranslationId": "",
+              "iosTranslationId": "question_user_reviews_name_03"
+            },
+            {
+              "sourceText": "隔壁小黑",
+              "translation": "",
+              "translations": {},
+              "androidTranslationId": "",
+              "iosTranslationId": "question_user_reviews_name_04"
+            },
+            {
+              "sourceText": "杯儿棒",
+              "translation": "",
+              "translations": {},
+              "androidTranslationId": "",
+              "iosTranslationId": "question_user_reviews_name_05"
+            },
+            {
+              "sourceText": "谢小花",
+              "translation": "",
+              "translations": {},
+              "androidTranslationId": "",
+              "iosTranslationId": "question_user_reviews_name_06"
+            }
+          ]
+        },
+        {
+          "number": 4,
+          "x": 0.4350104166666667,
+          "y": 0.6970683882389163,
+          "sourceText": "这个App真的很棒，我比较胖，跟着软件一点点练习，感觉身体都没有以前那么笨重了，课程丰富专业，在家随时随地都可练。",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "",
+          "iosTranslationId": "question_user_reviews_content_01",
+          "subItems": [
+            {
+              "sourceText": "这个app非常好，里面有很多不同健身设备的课程。有针对不同部位的训练，还分不同的等级，非常专业。",
+              "translation": "",
+              "translations": {},
+              "androidTranslationId": "",
+              "iosTranslationId": "question_user_reviews_content_02"
+            },
+            {
+              "sourceText": "从2021年遇到SPAX，真有一种相见恨晚的感觉！非常感谢与SPAX陪我一起成长的日子，每天晨起打卡过后一天都活力满满的！",
+              "translation": "",
+              "translations": {},
+              "androidTranslationId": "",
+              "iosTranslationId": "question_user_reviews_content_03"
+            },
+            {
+              "sourceText": "跟着SPAX练了两年，体型越来越好，很多慢性病也都好了，锻炼不仅改变的是形体，对我来说改变更多的是心态。",
+              "translation": "",
+              "translations": {},
+              "androidTranslationId": "",
+              "iosTranslationId": "question_user_reviews_content_04"
+            },
+            {
+              "sourceText": "使用这个APP训练后，整个人的状态都好了很多，每天都很有活力，情绪慢慢变得平和，身体状态也更好了。",
+              "translation": "",
+              "translations": {},
+              "androidTranslationId": "",
+              "iosTranslationId": "question_user_reviews_content_05"
+            },
+            {
+              "sourceText": "非常感谢SPAX，这是我2年的减肥对比，从一个140斤的肥胖女孩变成了一个阳光灿烂身材苗条的健康女孩，每一天都在改变着我。",
+              "translation": "",
+              "translations": {},
+              "androidTranslationId": "",
+              "iosTranslationId": "question_user_reviews_content_06"
+            }
+          ]
+        }
+      ],
+      "imageItems": [],
+      "noteItems": []
+    },
+    "questionnaire-tab-45::main": {
+      "pageName": "questionnaire-tab-45",
+      "pageTitle": "39.1",
+      "variantId": null,
+      "imageRef": "assets/screenshots/问卷tab/39.1.png?v=offline-info-page-v2-20261113-13",
+      "items": [
+        {
+          "number": 1,
+          "x": 0.19616666666666666,
+          "y": 0.6292814809113301,
+          "sourceText": "能收到你的好评，是我们最大的动力！",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "",
+          "iosTranslationId": "Register_Ask_Reviews_Title",
+          "subItems": []
+        },
+        {
+          "number": 3,
+          "x": 0.7127083333333334,
+          "y": 0.8650611915024631,
+          "sourceText": "赏一个五星！",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "",
+          "iosTranslationId": "Register_Ask_Reviews_OK_Text",
+          "subItems": []
+        },
+        {
+          "number": 4,
+          "x": 0.7477395833333333,
+          "y": 0.961178032635468,
+          "sourceText": "不用了",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "",
+          "iosTranslationId": "Register_Ask_Reviews_NO_Text",
+          "subItems": []
+        }
+      ],
+      "imageItems": [],
+      "noteItems": []
+    },
+    "questionnaire-tab-46::main": {
+      "pageName": "questionnaire-tab-46",
+      "pageTitle": "40",
+      "variantId": null,
+      "imageRef": "assets/screenshots/问卷tab/40.png?v=offline-info-page-v2-20261113-13",
+      "items": [
+        {
+          "number": 1,
+          "x": 0.35183333333333333,
+          "y": 0.3737780942118227,
+          "sourceText": "跑步机",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "",
+          "iosTranslationId": "question_equipment_treadmill",
+          "subItems": [
+            {
+              "sourceText": "动感单车",
+              "translation": "",
+              "translations": {},
+              "androidTranslationId": "",
+              "iosTranslationId": "question_equipment_cycle"
+            },
+            {
+              "sourceText": "椭圆机",
+              "translation": "",
+              "translations": {},
+              "androidTranslationId": "",
+              "iosTranslationId": "question_equipment_elliptical"
+            },
+            {
+              "sourceText": "划船机",
+              "translation": "",
+              "translations": {},
+              "androidTranslationId": "",
+              "iosTranslationId": "question_equipment_rowing"
+            },
+            {
+              "sourceText": "健腹轮",
+              "translation": "",
+              "translations": {},
+              "androidTranslationId": "",
+              "iosTranslationId": "question_equipment_ab_wheel"
+            },
+            {
+              "sourceText": "壶铃",
+              "translation": "",
+              "translations": {},
+              "androidTranslationId": "",
+              "iosTranslationId": "question_equipment_kettlebells"
+            },
+            {
+              "sourceText": "健身垫",
+              "translation": "",
+              "translations": {},
+              "androidTranslationId": "",
+              "iosTranslationId": "question_equipment_mat"
+            },
+            {
+              "sourceText": "哑铃",
+              "translation": "",
+              "translations": {},
+              "androidTranslationId": "",
+              "iosTranslationId": "question_equipment_dumbbell"
+            },
+            {
+              "sourceText": "跳绳",
+              "translation": "",
+              "translations": {},
+              "androidTranslationId": "",
+              "iosTranslationId": "question_equipment_jump_rope"
+            }
+          ]
+        }
+      ],
+      "imageItems": [],
+      "noteItems": []
+    },
+    "questionnaire-tab-47::main": {
+      "pageName": "questionnaire-tab-47",
+      "pageTitle": "41",
+      "variantId": null,
+      "imageRef": "assets/screenshots/问卷tab/41.png?v=offline-info-page-v2-20261113-13",
+      "items": [
+        {
+          "number": 1,
+          "x": 0.5545520833333333,
+          "y": 0.1476293103448276,
+          "sourceText": "你是否面临以下问题？",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "",
+          "iosTranslationId": "question_user_problems_title",
+          "subItems": []
+        },
+        {
+          "number": 2,
+          "x": 0.12321875,
+          "y": 0.8944687115147784,
+          "sourceText": "否",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "",
+          "iosTranslationId": "question_no",
+          "subItems": []
+        },
+        {
+          "number": 3,
+          "x": 0.46591666666666665,
+          "y": 0.9056294258004927,
+          "sourceText": "是",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "",
+          "iosTranslationId": "question_yes",
+          "subItems": []
+        },
+        {
+          "number": 4,
+          "x": 0.7351041666666667,
+          "y": 0.7242918719211823,
+          "sourceText": "我担心枯燥的锻炼会让走步机积灰。",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "",
+          "iosTranslationId": "Register_User_Problems_1_1",
+          "subItems": [
+            {
+              "sourceText": "我担心枯燥乏味的运动，让跑步机闲置成为晾衣架。",
+              "translation": "",
+              "translations": {},
+              "androidTranslationId": "",
+              "iosTranslationId": "Register_User_Problems_1_2"
+            },
+            {
+              "sourceText": "我担心枯燥乏味的运动，让单车闲置成为晾衣架。",
+              "translation": "",
+              "translations": {},
+              "androidTranslationId": "",
+              "iosTranslationId": "Register_User_Problems_1_3"
+            },
+            {
+              "sourceText": "我担心枯燥乏味的运动，让划船机闲置成为摆设。",
+              "translation": "",
+              "translations": {},
+              "androidTranslationId": "",
+              "iosTranslationId": "Register_User_Problems_1_4"
+            },
+            {
+              "sourceText": "我担心枯燥乏味的运动，让椭圆机闲置成为晾衣架。",
+              "translation": "",
+              "translations": {},
+              "androidTranslationId": "",
+              "iosTranslationId": "Register_User_Problems_1_5"
+            },
+            {
+              "sourceText": "经常因为枯燥乏味的运动，让我半途而废。",
+              "translation": "",
+              "translations": {},
+              "androidTranslationId": "",
+              "iosTranslationId": "Register_User_Problems_1_6"
+            },
+            {
+              "sourceText": "我担心枯燥乏味的运动，让我的设备闲置成为摆设。",
+              "translation": "",
+              "translations": {},
+              "androidTranslationId": "",
+              "iosTranslationId": "Register_User_Problems_1_Equipment"
+            },
+            {
+              "sourceText": "我不知道如何使用%@实现我的减脂目标。",
+              "translation": "",
+              "translations": {},
+              "androidTranslationId": "",
+              "iosTranslationId": "Register_User_Problems_2_Equipment"
+            },
+            {
+              "sourceText": "我不知道如何使用%@等设备实现我的减脂目标。",
+              "translation": "",
+              "translations": {},
+              "androidTranslationId": "",
+              "iosTranslationId": "Register_User_Problems_2_Multiple"
+            },
+            {
+              "sourceText": "我不知道如何实现我的减脂目标。",
+              "translation": "",
+              "translations": {},
+              "androidTranslationId": "",
+              "iosTranslationId": "Register_User_Problems_2_None"
+            }
+          ]
+        }
+      ],
+      "imageItems": [],
+      "noteItems": []
+    },
+    "questionnaire-tab-48::main": {
+      "pageName": "questionnaire-tab-48",
+      "pageTitle": "42",
+      "variantId": null,
+      "imageRef": "assets/screenshots/问卷tab/42.png?v=offline-info-page-v2-20261113-13",
+      "items": [
+        {
+          "number": 1,
+          "x": 0.7588229166666667,
+          "y": 0.28380926724137934,
+          "sourceText": "我们的课程就是为像你这样的人设计的！",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "",
+          "iosTranslationId": "Register_Made_For_You_Title",
+          "subItems": []
+        },
+        {
+          "number": 2,
+          "x": 0.47439583333333335,
+          "y": 0.5044931496305419,
+          "sourceText": "50,000,000+ SPAX用户",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "",
+          "iosTranslationId": "Register_Made_For_You_Count",
+          "subItems": []
+        },
+        {
+          "number": 3,
+          "x": 0.7285104166666667,
+          "y": 0.7022205972906403,
+          "sourceText": "%@ 的用户表示",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "",
+          "iosTranslationId": "Register_Made_For_You_Result",
+          "subItems": [
+            {
+              "sourceText": "86%",
+              "translation": "",
+              "translations": {},
+              "androidTranslationId": "",
+              "iosTranslationId": "Register_Made_For_You_Percent"
+            },
+            {
+              "sourceText": "我们提供的练习计划很有效，并且能坚持下来。",
+              "translation": "",
+              "translations": {},
+              "androidTranslationId": "",
+              "iosTranslationId": "Register_Made_For_You_Description"
+            }
+          ]
+        }
+      ],
+      "imageItems": [],
+      "noteItems": []
+    },
+    "questionnaire-tab-49::main": {
+      "pageName": "questionnaire-tab-49",
+      "pageTitle": "43",
+      "variantId": null,
+      "imageRef": "assets/screenshots/问卷tab/43.png?v=offline-info-page-v2-20261113-13",
+      "items": [
+        {
+          "number": 1,
+          "x": 0.6033020833333333,
+          "y": 0.16875769704433496,
+          "sourceText": "减肥是如何改变你脸部的",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "",
+          "iosTranslationId": "question_face_change_title",
+          "subItems": []
+        },
+        {
+          "number": 2,
+          "x": 0.7635625,
+          "y": 0.7329943426724138,
+          "sourceText": "减肥可以消除面颊和下颌线的脂肪，并紧致松弛的皮肤。",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "",
+          "iosTranslationId": "question_face_change_description",
+          "subItems": []
+        },
+        {
+          "number": 3,
+          "x": 0.2255625,
+          "y": 0.5744737145935961,
+          "sourceText": "kg",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "",
+          "iosTranslationId": "Register_Plan_Unit_kg",
+          "subItems": [
+            {
+              "sourceText": "lbs",
+              "translation": "",
+              "translations": {},
+              "androidTranslationId": "",
+              "iosTranslationId": "Register_Plan_Unit_lbs"
+            }
+          ]
+        },
+        {
+          "number": 4,
+          "x": 0.70146875,
+          "y": 0.8860981758004927,
+          "sourceText": "下一步",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "",
+          "iosTranslationId": "question_next",
+          "subItems": []
+        }
+      ],
+      "imageItems": [],
+      "noteItems": []
+    },
+    "questionnaire-tab-50::main": {
+      "pageName": "questionnaire-tab-50",
+      "pageTitle": "44",
+      "variantId": null,
+      "imageRef": "assets/screenshots/问卷tab/44.png?v=offline-info-page-v2-20261113-13",
+      "items": [
+        {
+          "number": 1,
+          "x": 0.6349375,
+          "y": 0.8759188346674877,
+          "sourceText": "是",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "",
+          "iosTranslationId": "question_yes",
+          "subItems": []
+        },
+        {
+          "number": 2,
+          "x": 0.18908333333333333,
+          "y": 0.8692993765394089,
+          "sourceText": "否",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "",
+          "iosTranslationId": "question_no",
+          "subItems": []
+        },
+        {
+          "number": 3,
+          "x": 0.55853125,
+          "y": 0.6174376539408867,
+          "sourceText": "你是否想要",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "",
+          "iosTranslationId": "question_feel_fitter_title",
+          "subItems": [
+            {
+              "sourceText": "身材更好？",
+              "translation": "",
+              "translations": {},
+              "androidTranslationId": "",
+              "iosTranslationId": "question_feel_fitter_subtitle"
+            }
+          ]
+        }
+      ],
+      "imageItems": [],
+      "noteItems": []
+    },
+    "questionnaire-tab-51::main": {
+      "pageName": "questionnaire-tab-51",
+      "pageTitle": "45",
+      "variantId": null,
+      "imageRef": "assets/screenshots/问卷tab/45.png?v=offline-info-page-v2-20261113-13",
+      "items": [
+        {
+          "number": 1,
+          "x": 0.6691354166666666,
+          "y": 0.8704443118842364,
+          "sourceText": "是",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "",
+          "iosTranslationId": "question_yes",
+          "subItems": []
+        },
+        {
+          "number": 2,
+          "x": 0.21838541666666667,
+          "y": 0.8691310036945813,
+          "sourceText": "否",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "",
+          "iosTranslationId": "question_no",
+          "subItems": []
+        },
+        {
+          "number": 3,
+          "x": 0.6578125,
+          "y": 0.6569138700738916,
+          "sourceText": "你是否想变得",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "",
+          "iosTranslationId": "question_feel_attractive_title",
+          "subItems": []
+        },
+        {
+          "number": 4,
+          "x": 0.7726770833333333,
+          "y": 0.7326287330665024,
+          "sourceText": "更有吸引力？",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "",
+          "iosTranslationId": "question_feel_attractive_subtitle",
+          "subItems": []
+        }
+      ],
+      "imageItems": [],
+      "noteItems": []
+    },
+    "questionnaire-tab-52::main": {
+      "pageName": "questionnaire-tab-52",
+      "pageTitle": "46",
+      "variantId": null,
+      "imageRef": "assets/screenshots/问卷tab/46.png?v=offline-info-page-v2-20261113-13",
+      "items": [],
+      "imageItems": [],
+      "noteItems": [
+        {
+          "number": 1,
+          "x": 0.48242708333333334,
+          "y": 0.6090815501847291,
+          "sourceText": "非常不错",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "",
+          "iosTranslationId": "register_plan_b_congratulation_video",
+          "note": "这是个视频，不知道如何处理",
+          "subItems": []
+        }
+      ]
+    },
+    "questionnaire-tab-53::main": {
+      "pageName": "questionnaire-tab-53",
+      "pageTitle": "47",
+      "variantId": null,
+      "imageRef": "assets/screenshots/问卷tab/47.png?v=offline-info-page-v2-20261113-13",
+      "items": [
+        {
+          "number": 1,
+          "x": 0.70546875,
+          "y": 0.5678783097290641,
+          "sourceText": "与SPAX平台的合作",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "",
+          "iosTranslationId": "Register_About_Us_Text",
+          "subItems": []
+        },
+        {
+          "number": 2,
+          "x": 0.7453541666666667,
+          "y": 0.9143559498152709,
+          "sourceText": "下一步",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "",
+          "iosTranslationId": "Register_About_Us_Next",
+          "subItems": []
+        }
+      ],
+      "imageItems": [
+        {
+          "number": 1,
+          "x": 0.45226041666666666,
+          "y": 0.19577913331280788,
+          "androidResourceId": "",
+          "iosResourceId": "register_page_plan_b_about_us_rank_show_image"
+        }
+      ],
+      "noteItems": []
+    },
+    "questionnaire-tab-54::main": {
+      "pageName": "questionnaire-tab-54",
+      "pageTitle": "48",
+      "variantId": null,
+      "imageRef": "assets/screenshots/问卷tab/48.png?v=offline-info-page-v2-20261113-13",
+      "items": [
+        {
+          "number": 1,
+          "x": 0.8533854166666667,
+          "y": 0.3340469134852217,
+          "sourceText": "30,000,000+",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "",
+          "iosTranslationId": "question_create_plan_users_count",
+          "subItems": []
+        },
+        {
+          "number": 2,
+          "x": 0.6393541666666667,
+          "y": 0.4152651631773399,
+          "sourceText": "用户",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "",
+          "iosTranslationId": "question_create_plan_users",
+          "subItems": []
+        },
+        {
+          "number": 3,
+          "x": 0.7756666666666666,
+          "y": 0.4736568657635468,
+          "sourceText": "选择了SPAX！",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "",
+          "iosTranslationId": "question_create_plan_choose_spax",
+          "subItems": []
+        }
+      ],
+      "imageItems": [],
+      "noteItems": []
+    },
+    "questionnaire-tab-55::main": {
+      "pageName": "questionnaire-tab-55",
+      "pageTitle": "49",
+      "variantId": null,
+      "imageRef": "assets/screenshots/问卷tab/49.png?v=offline-info-page-v2-20261113-13",
+      "items": [
+        {
+          "number": 1,
+          "x": 0.557949317893401,
+          "y": 0.33064713064713064,
+          "sourceText": "500,000+",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "",
+          "iosTranslationId": "question_create_plan_courses_count",
+          "subItems": []
+        },
+        {
+          "number": 2,
+          "x": 0.5172410374365483,
+          "y": 0.3962881562881563,
+          "sourceText": "各式课程",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "",
+          "iosTranslationId": "question_create_plan_courses",
+          "subItems": []
+        },
+        {
+          "number": 3,
+          "x": 0.2499603426395939,
+          "y": 0.4601098901098901,
+          "sourceText": "包含跑步机、单车、划船机、椭圆机等",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "",
+          "iosTranslationId": "question_create_plan_equipment",
+          "subItems": []
+        }
+      ],
+      "imageItems": [
+        {
+          "number": 1,
+          "x": 0.4397505552030457,
+          "y": 0.6821611721611721,
+          "androidResourceId": "",
+          "iosResourceId": "register_plan_b_create_loading_bottom_animation_img_4_0"
+        },
+        {
+          "number": 2,
+          "x": 0.5147822810913706,
+          "y": 0.6751282051282051,
+          "androidResourceId": "",
+          "iosResourceId": "register_plan_b_create_loading_bottom_animation_img_5_0"
+        },
+        {
+          "number": 3,
+          "x": 0.5931650539340102,
+          "y": 0.6673382173382173,
+          "androidResourceId": "",
+          "iosResourceId": "register_plan_b_create_loading_bottom_animation_img_4_1"
+        },
+        {
+          "number": 4,
+          "x": 0.6609791402284264,
+          "y": 0.6744688644688644,
+          "androidResourceId": "",
+          "iosResourceId": "register_plan_b_create_loading_bottom_animation_img_5_1"
+        },
+        {
+          "number": 5,
+          "x": 0.7555619447969543,
+          "y": 0.6691697191697191,
+          "androidResourceId": "",
+          "iosResourceId": "register_plan_b_create_loading_bottom_animation_img_4_2"
+        },
+        {
+          "number": 6,
+          "x": 0.40183811865482233,
+          "y": 0.8173870573870574,
+          "androidResourceId": "",
+          "iosResourceId": "register_plan_b_create_loading_bottom_animation_img_5_2"
+        },
+        {
+          "number": 7,
+          "x": 0.4922569003807107,
+          "y": 0.817997557997558,
+          "androidResourceId": "",
+          "iosResourceId": "register_plan_b_create_loading_bottom_animation_img_4_3"
+        },
+        {
+          "number": 8,
+          "x": 0.5910037277918782,
+          "y": 0.8127594627594628,
+          "androidResourceId": "",
+          "iosResourceId": "register_plan_b_create_loading_bottom_animation_img_5_3"
+        },
+        {
+          "number": 9,
+          "x": 0.6909402760152284,
+          "y": 0.8244322344322345,
+          "androidResourceId": "",
+          "iosResourceId": "register_plan_b_create_loading_bottom_animation_img_4_4"
+        },
+        {
+          "number": 10,
+          "x": 0.7652978267766497,
+          "y": 0.8305006105006105,
+          "androidResourceId": "",
+          "iosResourceId": "register_plan_b_create_loading_bottom_animation_img_5_4"
+        }
+      ],
+      "noteItems": []
+    },
+    "questionnaire-tab-56::main": {
+      "pageName": "questionnaire-tab-56",
+      "pageTitle": "50",
+      "variantId": null,
+      "imageRef": "assets/screenshots/问卷tab/50.png?v=offline-info-page-v2-20261113-13",
+      "items": [
+        {
+          "number": 1,
+          "x": 0.8327285627407257,
+          "y": 0.26674624350512566,
+          "sourceText": "正在为你定制专属计划方案...",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "",
+          "iosTranslationId": "question_create_plan_preparing",
+          "subItems": [
+            {
+              "sourceText": "正在分析你的个人资料...",
+              "translation": "",
+              "translations": {},
+              "androidTranslationId": "",
+              "iosTranslationId": "question_create_plan_analyzing"
+            },
+            {
+              "sourceText": "正在生成你的专属课程方案...",
+              "translation": "",
+              "translations": {},
+              "androidTranslationId": "",
+              "iosTranslationId": "question_create_plan_building"
+            }
+          ]
+        },
+        {
+          "number": 2,
+          "x": 0.1299614838840462,
+          "y": 0.34504049056780417,
+          "sourceText": "4.5",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "",
+          "iosTranslationId": "question_create_plan_rating",
+          "subItems": [
+            {
+              "sourceText": "%@ 超高评分",
+              "translation": "",
+              "translations": {},
+              "androidTranslationId": "",
+              "iosTranslationId": "question_create_plan_rating_title"
+            }
+          ]
+        },
+        {
+          "number": 3,
+          "x": 0.3902696128116765,
+          "y": 0.44895847961428637,
+          "sourceText": "最受欢迎减肥健身应用",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "",
+          "iosTranslationId": "question_create_plan_popular",
+          "subItems": []
+        },
+        {
+          "number": 4,
+          "x": 0.5867828907358605,
+          "y": 0.9028179562795488,
+          "sourceText": "16万 App Store 评论",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "",
+          "iosTranslationId": "question_create_plan_reviews",
+          "subItems": []
+        }
+      ],
+      "imageItems": [],
+      "noteItems": []
+    },
+    "questionnaire-tab-57::main": {
+      "pageName": "questionnaire-tab-57",
+      "pageTitle": "51",
+      "variantId": null,
+      "imageRef": "assets/screenshots/问卷tab/51.png?v=offline-info-page-v2-20261113-13",
+      "items": [
+        {
+          "number": 1,
+          "x": 0.45208066953388354,
+          "y": 0.04120246409646675,
+          "sourceText": "已为你生成\\n私人专属方案",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "",
+          "iosTranslationId": "question_plan_overview_title",
+          "subItems": []
+        },
+        {
+          "number": 2,
+          "x": 0.7111182145763106,
+          "y": 0.09625610874978935,
+          "sourceText": "你将在%1$@ %2$@",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "",
+          "iosTranslationId": "question_plan_overview_change",
+          "subItems": [
+            {
+              "sourceText": "减重%1$@%2$@",
+              "translation": "",
+              "translations": {},
+              "androidTranslationId": "",
+              "iosTranslationId": "question_plan_overview_lose"
+            },
+            {
+              "sourceText": "增肌%1$@%2$@",
+              "translation": "",
+              "translations": {},
+              "androidTranslationId": "",
+              "iosTranslationId": "question_plan_overview_gain"
+            }
+          ]
+        },
+        {
+          "number": 3,
+          "x": 0.13777170754388005,
+          "y": 0.17489748534836258,
+          "sourceText": "今天",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "",
+          "iosTranslationId": "question_weight_change_Today",
+          "subItems": [
+            {
+              "sourceText": "第一周",
+              "translation": "",
+              "translations": {},
+              "androidTranslationId": "",
+              "iosTranslationId": "question_plan_overview_week_one"
+            },
+            {
+              "sourceText": "在与你相似的情况下，使用SPAX有%@的人达成目标！",
+              "translation": "",
+              "translations": {},
+              "androidTranslationId": "",
+              "iosTranslationId": "question_plan_overview_success"
+            },
+            {
+              "sourceText": "86%",
+              "translation": "",
+              "translations": {},
+              "androidTranslationId": "",
+              "iosTranslationId": "Register_Made_For_You_Percent"
+            }
+          ]
+        },
+        {
+          "number": 4,
+          "x": 0.4239218877135883,
+          "y": 0.2571432583743704,
+          "sourceText": "你的评估结果",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "",
+          "iosTranslationId": "question_plan_overview_assessment",
+          "subItems": []
+        },
+        {
+          "number": 5,
+          "x": 0.17331163547599673,
+          "y": 0.31428464433501224,
+          "sourceText": "年龄",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "",
+          "iosTranslationId": "question_start_age",
+          "subItems": [
+            {
+              "sourceText": "身高",
+              "translation": "",
+              "translations": {},
+              "androidTranslationId": "",
+              "iosTranslationId": "question_info_height"
+            },
+            {
+              "sourceText": "体重",
+              "translation": "",
+              "translations": {},
+              "androidTranslationId": "",
+              "iosTranslationId": "question_info_weight"
+            }
+          ]
+        },
+        {
+          "number": 6,
+          "x": 0.2308206439614088,
+          "y": 0.3551126256857715,
+          "sourceText": "偏低",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "",
+          "iosTranslationId": "question_weight_bmi_part_01_tip",
+          "subItems": [
+            {
+              "sourceText": "正常",
+              "translation": "",
+              "translations": {},
+              "androidTranslationId": "",
+              "iosTranslationId": "question_weight_bmi_part_02_tip"
+            },
+            {
+              "sourceText": "偏高",
+              "translation": "",
+              "translations": {},
+              "androidTranslationId": "",
+              "iosTranslationId": "question_weight_bmi_part_03_tip"
+            },
+            {
+              "sourceText": "体重偏轻",
+              "translation": "",
+              "translations": {},
+              "androidTranslationId": "",
+              "iosTranslationId": "question_bmi_part_01_tip"
+            },
+            {
+              "sourceText": "健康体重",
+              "translation": "",
+              "translations": {},
+              "androidTranslationId": "",
+              "iosTranslationId": "question_bmi_part_02_tip"
+            },
+            {
+              "sourceText": "超重",
+              "translation": "",
+              "translations": {},
+              "androidTranslationId": "",
+              "iosTranslationId": "question_bmi_part_03_tip"
+            },
+            {
+              "sourceText": "肥胖",
+              "translation": "",
+              "translations": {},
+              "androidTranslationId": "",
+              "iosTranslationId": "question_bmi_part_04_tip"
+            },
+            {
+              "sourceText": "重度肥胖",
+              "translation": "",
+              "translations": {},
+              "androidTranslationId": "",
+              "iosTranslationId": "question_bmi_part_05_tip"
+            }
+          ]
+        },
+        {
+          "number": 7,
+          "x": 0.45736952225967686,
+          "y": 0.38009530585878254,
+          "sourceText": "为你量身打造",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "",
+          "iosTranslationId": "question_plan_overview_tailored",
+          "subItems": [
+            {
+              "sourceText": "锻炼部位",
+              "translation": "",
+              "translations": {},
+              "androidTranslationId": "",
+              "iosTranslationId": "question_plan_overview_focus"
+            },
+            {
+              "sourceText": "每日燃烧",
+              "translation": "",
+              "translations": {},
+              "androidTranslationId": "",
+              "iosTranslationId": "question_plan_overview_daily_burn"
+            },
+            {
+              "sourceText": "%@卡路里",
+              "translation": "",
+              "translations": {},
+              "androidTranslationId": "",
+              "iosTranslationId": "question_plan_overview_calories"
+            },
+            {
+              "sourceText": "课程难度",
+              "translation": "",
+              "translations": {},
+              "androidTranslationId": "",
+              "iosTranslationId": "question_plan_overview_difficulty"
+            },
+            {
+              "sourceText": "健身设备",
+              "translation": "",
+              "translations": {},
+              "androidTranslationId": "",
+              "iosTranslationId": "question_plan_overview_equipment"
+            },
+            {
+              "sourceText": "零基础课程",
+              "translation": "",
+              "translations": {},
+              "androidTranslationId": "",
+              "iosTranslationId": "question_course_level_beginner"
+            },
+            {
+              "sourceText": "初级入门课",
+              "translation": "",
+              "translations": {},
+              "androidTranslationId": "",
+              "iosTranslationId": "question_course_level_intro"
+            },
+            {
+              "sourceText": "中高级进阶课",
+              "translation": "",
+              "translations": {},
+              "androidTranslationId": "",
+              "iosTranslationId": "question_course_level_advanced"
+            }
+          ]
+        },
+        {
+          "number": 8,
+          "x": 0.36089154945949087,
+          "y": 0.4833261557473739,
+          "sourceText": "您的日历",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "",
+          "iosTranslationId": "Register_Plan_Show_Calendar_Title",
+          "subItems": [
+            {
+              "sourceText": "开始",
+              "translation": "",
+              "translations": {},
+              "androidTranslationId": "",
+              "iosTranslationId": "Register_Plan_Show_Calendar_Start"
+            },
+            {
+              "sourceText": "训练阶段",
+              "translation": "",
+              "translations": {},
+              "androidTranslationId": "",
+              "iosTranslationId": "question_plan_show_training_journey"
+            }
+          ]
+        },
+        {
+          "number": 9,
+          "x": 0.7558409857026619,
+          "y": 0.9368388039021102,
+          "sourceText": "获取我的专属方案",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "",
+          "iosTranslationId": "question_plan_overview_next",
+          "subItems": []
+        }
+      ],
+      "imageItems": [],
+      "noteItems": []
+    },
+    "questionnaire-tab-58::main": {
+      "pageName": "questionnaire-tab-58",
+      "pageTitle": "52",
+      "variantId": null,
+      "imageRef": "assets/screenshots/问卷tab/52.png?v=offline-info-page-v2-20261113-13",
+      "items": [
+        {
+          "number": 1,
+          "x": 0.48077128321889784,
+          "y": 0.05715542906360589,
+          "sourceText": "你的训练日历",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "",
+          "iosTranslationId": "qusetion_pay_calender_title",
+          "subItems": []
+        },
+        {
+          "number": 2,
+          "x": 0.1435661176135757,
+          "y": 0.08204916958451139,
+          "sourceText": "开始",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "",
+          "iosTranslationId": "Register_Plan_Show_Calendar_Start",
+          "subItems": [
+            {
+              "sourceText": "手臂",
+              "translation": "",
+              "translations": {},
+              "androidTranslationId": "",
+              "iosTranslationId": "question_body_arms"
+            },
+            {
+              "sourceText": "胸部",
+              "translation": "",
+              "translations": {},
+              "androidTranslationId": "",
+              "iosTranslationId": "question_body_pecs"
+            },
+            {
+              "sourceText": "腹部",
+              "translation": "",
+              "translations": {},
+              "androidTranslationId": "",
+              "iosTranslationId": "question_body_belly"
+            },
+            {
+              "sourceText": "腿部",
+              "translation": "",
+              "translations": {},
+              "androidTranslationId": "",
+              "iosTranslationId": "question_body_legs"
+            }
+          ]
+        },
+        {
+          "number": 3,
+          "x": 0.8123021096445978,
+          "y": 0.20465482052914413,
+          "sourceText": "真实用户 & 真实效果",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "",
+          "iosTranslationId": "question_pay_user_change",
+          "subItems": []
+        },
+        {
+          "number": 4,
+          "x": 0.2874346294781031,
+          "y": 0.3792761248525474,
+          "sourceText": "之前",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "",
+          "iosTranslationId": "Register_Pay_People_Results_Before_Text",
+          "subItems": []
+        },
+        {
+          "number": 5,
+          "x": 0.68880073997652,
+          "y": 0.373181418166158,
+          "sourceText": "之后",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "",
+          "iosTranslationId": "Register_Pay_People_Results_After_Text",
+          "subItems": []
+        },
+        {
+          "number": 6,
+          "x": 0.3912447970400939,
+          "y": 0.43491489879603795,
+          "sourceText": "健身应用",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "",
+          "iosTranslationId": "question_pay_trophy_category",
+          "subItems": []
+        },
+        {
+          "number": 7,
+          "x": 0.4153473976306521,
+          "y": 0.48270357818263526,
+          "sourceText": "下载量",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "",
+          "iosTranslationId": "question_pay_trophy_downloads",
+          "subItems": []
+        },
+        {
+          "number": 8,
+          "x": 0.7598633889501583,
+          "y": 0.5401773175800925,
+          "sourceText": "权威平台认可",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "",
+          "iosTranslationId": "question_pay_brand",
+          "subItems": []
+        },
+        {
+          "number": 9,
+          "x": 0.7390515493258387,
+          "y": 0.6750660025839309,
+          "sourceText": "关于我们的团队",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "",
+          "iosTranslationId": "question_pay_about_us",
+          "subItems": []
+        },
+        {
+          "number": 10,
+          "x": 0.7996727026930877,
+          "y": 0.7348521729361319,
+          "sourceText": "为个人提供精准且个性化的训练建议与指导，确保训练的准确性与有效性，包括根据个人需求和目标对姿势、动作和训练强度进行个性化调整。",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "",
+          "iosTranslationId": "question_pay_us_intro",
+          "subItems": []
+        },
+        {
+          "number": 11,
+          "x": 0.36730228752356897,
+          "y": 0.9170005804482558,
+          "sourceText": "已有 1,649,599 人加入该计划",
+          "translation": "",
+          "translations": {},
+          "androidTranslationId": "",
+          "iosTranslationId": "question_pay_people_joined",
+          "subItems": [
+            {
+              "sourceText": "随时可取消",
+              "translation": "",
+              "translations": {},
+              "androidTranslationId": "",
+              "iosTranslationId": "Register_Pay_Cancel_Tip_Title"
+            },
+            {
+              "sourceText": "购买确认后，费用将从您的 App Store 账户中收取。除非在当前周期结束前至少 24 小时关闭自动续订，否则订阅将自动续期。",
+              "translation": "",
+              "translations": {},
+              "androidTranslationId": "",
+              "iosTranslationId": "Register_Pay_Cancel_Tip_Desc"
+            },
+            {
+              "sourceText": "更多",
+              "translation": "",
+              "translations": {},
+              "androidTranslationId": "",
+              "iosTranslationId": "Register_Pay_Cancel_Tip_More"
+            }
+          ]
+        }
+      ],
+      "imageItems": [],
+      "noteItems": []
+    },
+    "questionnaire-tab-60::main": {
+      "pageName": "questionnaire-tab-60",
+      "pageTitle": "挽留2",
+      "variantId": null,
+      "imageRef": "assets/screenshots/问卷tab/挽留2.png?v=offline-info-page-v2-20261113-13",
+      "items": [
+        {
+          "number": 1,
+          "x": 0.6507083333333333,
+          "y": 0.9394002078201971,
+          "sourceText": "不用了，谢谢",
+          "translation": "",
+          "translations": {
+            "zh": "不用了，谢谢"
+          },
+          "androidTranslationId": "",
+          "iosTranslationId": "Register_Retain_Again_Bottom_Close",
+          "subItems": []
+        }
+      ],
+      "imageItems": [],
+      "noteItems": []
+    }
+  }
+}

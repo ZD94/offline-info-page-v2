@@ -420,7 +420,7 @@
     id: 'questionnaire-tab',
     label: '问卷tab',
     directory: '问卷tab',
-    annotationFile: '',
+    annotationFile: '标注结果/问卷tab/标注-最终结果.json',
     pages: copyPages(questionnairePages),
     reviewPages: copyPages(questionnairePages),
     variants: {},
