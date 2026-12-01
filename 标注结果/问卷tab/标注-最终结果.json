@@ -2558,7 +2558,7 @@
             "ko": "나이가 어떻게 되시나요?"
           },
           "androidTranslationId": "question_age_title",
-          "iosTranslationId": "question_age_desc",
+          "iosTranslationId": "question_age_title",
           "subItems": []
         },
         {
@@ -9296,7 +9296,7 @@
               "sourceText": "<![CDATA[🎓 Experts say that combining %1$s with anaerobic exercise is <font color=#FF3F5C>more effective for fat loss and body shaping than other methods</fornt>. Pair it with proper breathing for immediate fat-loss results!]]>",
               "translation": "",
               "translations": {
-                "zh": "<![CDATA[🎓 专家表明，%1$s和无氧结合的运动，<font color=#FF3F5C>减脂塑形效果比其他方式更有效</fornt>，配合呼吸进行练习，减脂效果立竿见影!]]>",
+                "zh": "<![CDATA[🎓 专家表明，%1$s和无氧结合的运动，<font color=#FF3F5C>减脂塑形效果比其他方式更有效</font>，配合呼吸进行练习，减脂效果立竿见影!]]>",
                 "th": "<![CDATA[🎓 ผู้เชี่ยวชาญกล่าวว่าการผสมผสาน %1$s เข้ากับการออกกำลังกายแบบไม่ใช้ออกซิเจนนั้น <font color=#FF3F5C>ได้ผลดีต่อการลดไขมันและกระชับสัดส่วนมากกว่าวิธีอื่น</fornt> จับคู่กับการหายใจที่ถูกต้องเพื่อผลลัพธ์การลดไขมันที่เห็นได้ทันที!]]>",
                 "ms": "<![CDATA[🎓 Pakar menyatakan bahawa menggabungkan %1$s dengan senaman anaerobik adalah <font color=#FF3F5C>lebih berkesan untuk pembakaran lemak dan pembentukan badan berbanding kaedah lain</fornt>. Gabungkan dengan pernafasan yang betul untuk hasil pembakaran lemak yang segera!]]>",
                 "de": "<![CDATA[🎓 Laut Expert:innen ist die Kombination aus %1$s mit anaerobem Training <font color=#FF3F5C>effektiver für Fettabbau und Körperformung als andere Methoden</fornt>. Kombiniere es mit richtigem Atmen für sofortige Fettverbrennungsergebnisse!]]>",
