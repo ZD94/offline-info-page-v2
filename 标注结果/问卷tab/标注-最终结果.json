@@ -5244,6 +5244,126 @@
               },
               "androidTranslationId": "",
               "iosTranslationId": "question_body_type_goal_lose_change"
+            },
+            {
+               "sourceText": "👌",
+              "translation": "",
+              "translations": {
+                "zh": "👌",
+                "th": "👌",
+                "ms": "👌",
+                "de": "👌",
+                "tr": "👌",
+                "fr": "👌",
+                "uk": "👌",
+                "ar-SA": "👌",
+                "es-ES": "👌",
+                "es-CO": "👌",
+                "es-MX": "👌",
+                "it": "👌",
+                "id": "👌",
+                "ru": "👌",
+                "ja": "👌",
+                "ko": "👌"
+              },
+              "androidTranslationId": "",
+              "iosTranslationId": "question_body_type_goal_easy_emoji"
+            },
+               {
+               "sourceText": "👌",
+              "translation": "",
+              "translations": {
+                "zh": "👌",
+                "th": "👌",
+                "ms": "👌",
+                "de": "👌",
+                "tr": "👌",
+                "fr": "👌",
+                "uk": "👌",
+                "ar-SA": "👌",
+                "es-ES": "👌",
+                "es-CO": "👌",
+                "es-MX": "👌",
+                "it": "👌",
+                "id": "👌",
+                "ru": "👌",
+                "ja": "👌",
+                "ko": "👌"
+              },
+              "androidTranslationId": "",
+              "iosTranslationId": "question_body_type_goal_easy_emoji"
+            },
+               {
+               "sourceText": "👌",
+              "translation": "",
+              "translations": {
+                "zh": "👌",
+                "th": "👌",
+                "ms": "👌",
+                "de": "👌",
+                "tr": "👌",
+                "fr": "👌",
+                "uk": "👌",
+                "ar-SA": "👌",
+                "es-ES": "👌",
+                "es-CO": "👌",
+                "es-MX": "👌",
+                "it": "👌",
+                "id": "👌",
+                "ru": "👌",
+                "ja": "👌",
+                "ko": "👌"
+              },
+              "androidTranslationId": "",
+              "iosTranslationId": "question_body_type_goal_easy_emoji"
+            },
+               {
+               "sourceText": "👌",
+              "translation": "",
+              "translations": {
+                "zh": "👌",
+                "th": "👌",
+                "ms": "👌",
+                "de": "👌",
+                "tr": "👌",
+                "fr": "👌",
+                "uk": "👌",
+                "ar-SA": "👌",
+                "es-ES": "👌",
+                "es-CO": "👌",
+                "es-MX": "👌",
+                "it": "👌",
+                "id": "👌",
+                "ru": "👌",
+                "ja": "👌",
+                "ko": "👌"
+              },
+              "androidTranslationId": "",
+              "iosTranslationId": "question_body_type_goal_reasonable_emoji"
+            },
+               {
+               "sourceText": "👌",
+              "translation": "",
+              "translations": {
+                "zh": "👌",
+                "th": "👌",
+                "ms": "👌",
+                "de": "👌",
+                "tr": "👌",
+                "fr": "👌",
+                "uk": "👌",
+                "ar-SA": "👌",
+                "es-ES": "👌",
+                "es-CO": "👌",
+                "es-MX": "👌",
+                "it": "👌",
+                "id": "👌",
+                "ru": "👌",
+                "ja": "👌",
+                "ko": "👌"
+              },
+              "androidTranslationId": "",
+              "iosTranslationId": "question_body_type_goal_easy_emoji"
             }
           ]
         }
