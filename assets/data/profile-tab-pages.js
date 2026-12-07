@@ -370,6 +370,7 @@
   const homePages = createPages(homeScreenshots, 'home-tab')
   const coursePages = createPages(courseScreenshots, 'course-tab')
   const questionnairePages = createPages(questionnaireScreenshots, 'questionnaire-tab')
+  const bluetoothPages = createPages(['1.jpg', '2.jpg', '3.jpg', '4.jpg', '5.jpg'], 'bluetooth-tab')
 
   const copyPages = pages => pages.map(page => ({
     ...page,
@@ -423,6 +424,15 @@
     annotationFile: '标注结果/问卷tab/标注-最终结果.json',
     pages: copyPages(questionnairePages),
     reviewPages: copyPages(questionnairePages),
+    variants: {},
+    reviewVariants: {}
+  }, {
+    id: 'bluetooth-tab',
+    label: '蓝牙tab',
+    directory: '蓝牙tab',
+    annotationFile: '标注结果/蓝牙tab/标注-最终结果.json',
+    pages: copyPages(bluetoothPages),
+    reviewPages: copyPages(bluetoothPages),
     variants: {},
     reviewVariants: {}
   }]

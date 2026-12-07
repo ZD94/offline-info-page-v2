@@ -1891,6 +1891,7 @@
       const MANUAL_ANNOTATION_CHECK_GAP_PX = 16
       const SCREENSHOT_LANGUAGE = 'zh'
       const QUESTIONNAIRE_SCREENSHOT_TAB_ID = 'questionnaire-tab'
+      const BLUETOOTH_SCREENSHOT_TAB_ID = 'bluetooth-tab'
       const DEFAULT_SCREENSHOT_DIRECTORY = '我的tab'
       const ASSET_VERSION = 'offline-info-page-v2-20261113-13'
       const screenshotTabs = normalizeScreenshotTabs(window.SCREENSHOT_TABS)
@@ -2060,6 +2061,9 @@
       if (currentScreenshotTab.id === QUESTIONNAIRE_SCREENSHOT_TAB_ID) {
         currentLanguage = 'en'
         writeStorage(LANGUAGE_STORAGE_KEY, currentLanguage)
+      } else if (currentScreenshotTab.id === BLUETOOTH_SCREENSHOT_TAB_ID) {
+        currentLanguage = 'zh'
+        writeStorage(LANGUAGE_STORAGE_KEY, currentLanguage)
       }
       if (!Object.hasOwn(languageLabels, currentTranslationLanguage) || currentTranslationLanguage === 'zh') currentTranslationLanguage = 'en'
       if (!['baseline', 'translation'].includes(currentReviewMode)) currentReviewMode = 'baseline'
@@ -2082,7 +2086,7 @@
       }
 
       function isQuestionnaireChineseAnnotationMode () {
-        return currentScreenshotTab?.id === QUESTIONNAIRE_SCREENSHOT_TAB_ID && currentLanguage === 'zh'
+        return [QUESTIONNAIRE_SCREENSHOT_TAB_ID, BLUETOOTH_SCREENSHOT_TAB_ID].includes(currentScreenshotTab?.id) && currentLanguage === 'zh'
       }
 
       function isManualAnnotationReadOnly () {
@@ -3040,6 +3044,9 @@
         currentScreenshotTabId = tab.id
         if (tab.id === QUESTIONNAIRE_SCREENSHOT_TAB_ID) {
           currentLanguage = 'en'
+          writeStorage(LANGUAGE_STORAGE_KEY, currentLanguage)
+        } else if (tab.id === BLUETOOTH_SCREENSHOT_TAB_ID) {
+          currentLanguage = 'zh'
           writeStorage(LANGUAGE_STORAGE_KEY, currentLanguage)
         }
         if (isManualAnnotationReadOnly()) setAnnotationEnabled(false)
@@ -4069,9 +4076,10 @@
         const emptySources = [...numberedPointStrokes(), ...notePointStrokes()].flatMap(stroke => {
           const review = annotationPointReview(stroke)
           const markerLabel = stroke.type === 'note-point' ? '备注标注' : '标注'
-          const locations = review.sourceText.trim() ? [] : [`${markerLabel} ${stroke.number}`]
+          const hasText = item => item.sourceText.trim() || (currentScreenshotTab.id === BLUETOOTH_SCREENSHOT_TAB_ID && (item.translations.zh || '').trim())
+          const locations = hasText(review) ? [] : [`${markerLabel} ${stroke.number}`]
           review.subItems.forEach((subItem, index) => {
-            if (!subItem.sourceText.trim()) locations.push(`${markerLabel} ${stroke.number} 的子项 ${index + 1}`)
+            if (!hasText(subItem)) locations.push(`${markerLabel} ${stroke.number} 的子项 ${index + 1}`)
           })
           return locations
         })
