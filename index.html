@@ -1867,7 +1867,7 @@
   <script src="assets/data/post-questionnaire-text.js?v=20261109-01"></script>
   <script src="assets/data/zh-questionnaire-variants.js?v=20261109-01"></script>
   <script src="assets/data/review-questionnaire-text.js?v=20261109-01"></script>
-  <script src="assets/data/profile-tab-pages.js?v=20261207-bluetooth"></script>
+  <script src="assets/data/profile-tab-pages.js?v=20261207-bluetooth-clean"></script>
   <script src="assets/data/ai-questionnaire-translations.js?v=20261109-02"></script>
   <script src="assets/data/deepseek-questionnaire-translations.js?v=20261109-04"></script>
   <script>
@@ -2382,6 +2382,32 @@
         } catch {
           return false
         }
+      }
+
+      function removeBundledBluetoothDrafts () {
+        const migrationKey = 'offline-info-page-v2:bluetooth-drafts-removed-v1'
+        if (readStorage(migrationKey, '') === 'done') return
+        const originals = {
+          '01': [[.72, .26, '激活蓝牙设备'], [.52, .32, '输入蓝牙授权码'], [.53, .365, '激活码格式错误'], [.38, .44, '取消'], [.75, .44, '确定']],
+          '02': [[.41, .32, '激活蓝牙设备']],
+          '03': [[.63, .45, '蓝牙连接失败'], [.69, .48, '此设备暂未获得官方授权'], [.49, .525, '输入蓝牙授权码'], [.75, .525, '授权'], [.72, .57, '请您联系品牌方客服获取授权码'], [.67, .602, '没有授权码，直接使用']],
+          '04': [[.65, .405, '蓝牙连接失败'], [.72, .46, '激活失败，错误码：1301'], [.6, .535, '联系客服']]
+        }
+        for (const [page, markers] of Object.entries(originals)) {
+          const target = savedAnnotations.targets[`bluetooth-tab-${page}::main`]
+          if (!Array.isArray(target?.strokes)) continue
+          target.strokes = target.strokes.filter(stroke => {
+            const original = markers[stroke.number - 1]
+            const review = stroke.review || {}
+            const translations = review.translations || {}
+            return !(original && stroke.type === 'numbered-point' && stroke.points?.length === 1 &&
+              stroke.points[0].x === original[0] && stroke.points[0].y === original[1] &&
+              translations.zh === original[2] && Object.keys(translations).every(key => key === 'zh') &&
+              !review.sourceText && !review.androidTranslationId && !review.iosTranslationId && !review.note &&
+              (!review.subItems || review.subItems.length === 0))
+          })
+        }
+        if (persistSavedAnnotations()) writeStorage(migrationKey, 'done')
       }
 
       function readBundledManualAnnotationFingerprints () {
@@ -5774,6 +5800,7 @@
       }
       window.addEventListener('pagehide', flushManualAnnotationAutoSave)
 
+      removeBundledBluetoothDrafts()
       renderLanguage()
       selectReviewMode(currentReviewMode, false)
       setAnnotationEnabled(false)
