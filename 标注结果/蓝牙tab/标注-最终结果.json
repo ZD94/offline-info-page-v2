@@ -1,0 +1,328 @@
+{
+  "metadata": {
+    "schemaVersion": 2,
+    "screenshotFolderName": "蓝牙tab",
+    "sourceLocale": "en",
+    "sourceLanguage": "英文",
+    "targetLocale": "zh-CN",
+    "targetLanguage": "中文",
+    "exportedAt": "2026-12-07T07:05:31.410Z",
+    "targetCount": 5,
+    "pointCount": 20,
+    "subItemCount": 0,
+    "imagePointCount": 0,
+    "notePointCount": 0
+  },
+  "targets": {
+    "bluetooth-tab-01::main": {
+      "pageName": "bluetooth-tab-01",
+      "pageTitle": "1",
+      "variantId": null,
+      "imageRef": "assets/screenshots/蓝牙tab/1.jpg?v=offline-info-page-v2-20261113-13",
+      "items": [
+        {
+          "number": 1,
+          "x": 0.6983821212922093,
+          "y": 0.2462240825534373,
+          "sourceText": "",
+          "translation": "激活蓝牙设备",
+          "translations": {
+            "zh": "激活蓝牙设备"
+          },
+          "androidTranslationId": "spax_ble_auth_devices",
+          "iosTranslationId": "",
+          "subItems": []
+        },
+        {
+          "number": 2,
+          "x": 0.5583963907351356,
+          "y": 0.31777143520921836,
+          "sourceText": "",
+          "translation": "输入蓝牙授权码",
+          "translations": {
+            "zh": "输入蓝牙授权码"
+          },
+          "androidTranslationId": "spax_ble_auth_code_input",
+          "iosTranslationId": "",
+          "subItems": []
+        },
+        {
+          "number": 3,
+          "x": 0.2301541556795251,
+          "y": 0.4829955649417987,
+          "sourceText": "",
+          "translation": "取消",
+          "translations": {
+            "zh": "取消"
+          },
+          "androidTranslationId": "spax_ble_cancel",
+          "iosTranslationId": "",
+          "subItems": []
+        },
+        {
+          "number": 4,
+          "x": 0.8142323028362746,
+          "y": 0.48849401331676884,
+          "sourceText": "",
+          "translation": "确定",
+          "translations": {
+            "zh": "确定"
+          },
+          "androidTranslationId": "spax_ble_ok",
+          "iosTranslationId": "",
+          "subItems": []
+        }
+      ],
+      "imageItems": [],
+      "noteItems": []
+    },
+    "bluetooth-tab-02::main": {
+      "pageName": "bluetooth-tab-02",
+      "pageTitle": "2",
+      "variantId": null,
+      "imageRef": "assets/screenshots/蓝牙tab/2.jpg?v=offline-info-page-v2-20261113-13",
+      "items": [
+        {
+          "number": 1,
+          "x": 0.4859900677806641,
+          "y": 0.4226656915824315,
+          "sourceText": "",
+          "translation": "激活蓝牙设备",
+          "translations": {
+            "zh": "激活蓝牙设备"
+          },
+          "androidTranslationId": "spax_ble_auth_devices",
+          "iosTranslationId": "",
+          "subItems": []
+        }
+      ],
+      "imageItems": [],
+      "noteItems": []
+    },
+    "bluetooth-tab-03::main": {
+      "pageName": "bluetooth-tab-03",
+      "pageTitle": "3",
+      "variantId": null,
+      "imageRef": "assets/screenshots/蓝牙tab/3.jpg?v=offline-info-page-v2-20261113-13",
+      "items": [
+        {
+          "number": 1,
+          "x": 0.6597655021390391,
+          "y": 0.43569894806553483,
+          "sourceText": "",
+          "translation": "蓝牙连接失败",
+          "translations": {
+            "zh": "蓝牙连接失败"
+          },
+          "androidTranslationId": "spax_ble_connect_failed",
+          "iosTranslationId": "",
+          "subItems": []
+        },
+        {
+          "number": 2,
+          "x": 0.23498139511594854,
+          "y": 0.47091267286470806,
+          "sourceText": "",
+          "translation": "此设备暂未获得官方授权",
+          "translations": {
+            "zh": "此设备暂未获得官方授权"
+          },
+          "androidTranslationId": "spax_ble_is_unofficial",
+          "iosTranslationId": "",
+          "subItems": []
+        },
+        {
+          "number": 3,
+          "x": 0.555982933059201,
+          "y": 0.5210094119838086,
+          "sourceText": "",
+          "translation": "输入蓝牙授权码",
+          "translations": {
+            "zh": "输入蓝牙授权码"
+          },
+          "androidTranslationId": "spax_ble_auth_code_input",
+          "iosTranslationId": "",
+          "subItems": []
+        },
+        {
+          "number": 4,
+          "x": 0.8094050633998512,
+          "y": 0.5090622237477055,
+          "sourceText": "",
+          "translation": "授权",
+          "translations": {
+            "zh": "授权"
+          },
+          "androidTranslationId": "spax_ble_auth_action",
+          "iosTranslationId": "",
+          "subItems": []
+        },
+        {
+          "number": 5,
+          "x": 0.7611342894583882,
+          "y": 0.568798164928221,
+          "sourceText": "",
+          "translation": "<![CDATA[请您联系<font color=#FF3F5C>品牌方客服</font> 获取授权码]]>",
+          "translations": {
+            "zh": "<![CDATA[请您联系<font color=#FF3F5C>品牌方客服</font> 获取授权码]]>"
+          },
+          "androidTranslationId": "spax_ble_auth_contract",
+          "iosTranslationId": "",
+          "subItems": []
+        },
+        {
+          "number": 6,
+          "x": 0.24946246525611024,
+          "y": 0.6024674473028296,
+          "sourceText": "",
+          "translation": "<![CDATA[<u>没有授权码，直接使用</u>]]>",
+          "translations": {
+            "zh": "<![CDATA[<u>没有授权码，直接使用</u>]]>"
+          },
+          "androidTranslationId": "spax_ble_auth_pay",
+          "iosTranslationId": "",
+          "subItems": []
+        }
+      ],
+      "imageItems": [],
+      "noteItems": []
+    },
+    "bluetooth-tab-04::main": {
+      "pageName": "bluetooth-tab-04",
+      "pageTitle": "4",
+      "variantId": null,
+      "imageRef": "assets/screenshots/蓝牙tab/4.jpg?v=offline-info-page-v2-20261113-13",
+      "items": [
+        {
+          "number": 1,
+          "x": 0.6790738117156242,
+          "y": 0.390082404534973,
+          "sourceText": "",
+          "translation": "蓝牙连接失败",
+          "translations": {
+            "zh": "蓝牙连接失败"
+          },
+          "androidTranslationId": "spax_ble_connect_failed",
+          "iosTranslationId": "",
+          "subItems": []
+        },
+        {
+          "number": 2,
+          "x": 0.7707884442466808,
+          "y": 0.5317346822922239,
+          "sourceText": "",
+          "translation": "联系客服",
+          "translations": {
+            "zh": "联系客服"
+          },
+          "androidTranslationId": "spax_ble_customer_service",
+          "iosTranslationId": "",
+          "subItems": []
+        }
+      ],
+      "imageItems": [],
+      "noteItems": []
+    },
+    "bluetooth-tab-05::main": {
+      "pageName": "bluetooth-tab-05",
+      "pageTitle": "5",
+      "variantId": null,
+      "imageRef": "assets/screenshots/蓝牙tab/5.jpg?v=offline-info-page-v2-20261113-13",
+      "items": [
+        {
+          "number": 1,
+          "x": 0.8639888333838689,
+          "y": 0.3031938092214005,
+          "sourceText": "",
+          "translation": "开通会员，连接设备",
+          "translations": {
+            "zh": "开通会员，连接设备"
+          },
+          "androidTranslationId": "spax_ble_pay_title",
+          "iosTranslationId": "",
+          "subItems": []
+        },
+        {
+          "number": 2,
+          "x": 0.9418547419183028,
+          "y": 0.3776431531505714,
+          "sourceText": "",
+          "translation": "连接符合条件的健身设备，并使用配套训练内容。",
+          "translations": {
+            "zh": "连接符合条件的健身设备，并使用配套训练内容。"
+          },
+          "androidTranslationId": "spax_ble_pay_intro",
+          "iosTranslationId": "",
+          "subItems": []
+        },
+        {
+          "number": 3,
+          "x": 0.6362017868520882,
+          "y": 0.40805415786432925,
+          "sourceText": "",
+          "translation": "会员权益",
+          "translations": {
+            "zh": "会员权益"
+          },
+          "androidTranslationId": "spax_ble_pay_benefits",
+          "iosTranslationId": "",
+          "subItems": []
+        },
+        {
+          "number": 4,
+          "x": 0.776825370172326,
+          "y": 0.44179140153920676,
+          "sourceText": "",
+          "translation": "解锁蓝牙设备连接",
+          "translations": {
+            "zh": "解锁蓝牙设备连接"
+          },
+          "androidTranslationId": "spax_ble_pay_benefit_pairing",
+          "iosTranslationId": "",
+          "subItems": []
+        },
+        {
+          "number": 5,
+          "x": 0.7454466108065366,
+          "y": 0.4820791811859203,
+          "sourceText": "",
+          "translation": "器械配套训练课程",
+          "translations": {
+            "zh": "器械配套训练课程"
+          },
+          "androidTranslationId": "spax_ble_pay_benefit_workouts",
+          "iosTranslationId": "",
+          "subItems": []
+        },
+        {
+          "number": 6,
+          "x": 0.8023932944123693,
+          "y": 0.5158504055109323,
+          "sourceText": "",
+          "translation": "专业教练视频带练",
+          "translations": {
+            "zh": "专业教练视频带练"
+          },
+          "androidTranslationId": "spax_ble_pay_benefit_classes",
+          "iosTranslationId": "",
+          "subItems": []
+        },
+        {
+          "number": 7,
+          "x": 0.8047177220952028,
+          "y": 0.5644537461005199,
+          "sourceText": "",
+          "translation": "运动数据与训练记录",
+          "translations": {
+            "zh": "运动数据与训练记录"
+          },
+          "androidTranslationId": "spax_ble_pay_benefit_tracking",
+          "iosTranslationId": "",
+          "subItems": []
+        }
+      ],
+      "imageItems": [],
+      "noteItems": []
+    }
+  }
+}

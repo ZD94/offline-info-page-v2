@@ -430,7 +430,7 @@
     id: 'bluetooth-tab',
     label: '蓝牙tab',
     directory: '蓝牙tab',
-    annotationFile: '',
+    annotationFile: '标注结果/蓝牙tab/标注-最终结果.json',
     pages: copyPages(bluetoothPages),
     reviewPages: copyPages(bluetoothPages),
     variants: {},
